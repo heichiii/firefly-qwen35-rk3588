@@ -1,0 +1,15 @@
+/sys/class/hwmon/hwmon7/of_node/cooling-levels
+ 00 00 00 00 00 00 00 32 00 00 00 64 00 00 00 96
+ 00 00 00 c8 00 00 00 ff
+/sys/class/hwmon/hwmon7/of_node/rockchip,temp-trips
+ 00 00 c3 50 00 00 00 01 00 00 d6 d8 00 00 00 02
+ 00 00 ea 60 00 00 00 03 00 00 fd e8 00 00 00 04
+ 00 01 11 70 00 00 00 05
+device
+name
+of_node
+power
+pwm1
+pwm1_enable
+subsystem
+uevent

@@ -1,0 +1,166 @@
+{
+  "control": {
+    "total": 6,
+    "valid_json": 3,
+    "exact": 3,
+    "strict_fields": 9,
+    "fenced_exact": 3,
+    "median_output_tokens": 26.5,
+    "cases": [
+      {
+        "case": "retrieval-0",
+        "expected": {
+          "城市": "天津",
+          "类别": "散热",
+          "优先级": "低"
+        },
+        "output": "```json\n{\n  \"城市\": \"天津\",\n  \"类别\": \"散热\",\n  \"优先级\": \"低\"\n}\n```",
+        "input": 3800,
+        "tokens": 33,
+        "strict": false
+      },
+      {
+        "case": "retrieval-1",
+        "expected": {
+          "城市": "重庆",
+          "类别": "供电",
+          "优先级": "中"
+        },
+        "output": "{\"城市\": \"重庆\", \"类别\": \"供电\", \"优先级\": \"中\"}",
+        "input": 3800,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-2",
+        "expected": {
+          "城市": "青岛",
+          "类别": "显示",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"青岛\", \"类别\": \"显示\", \"优先级\": \"高\"}",
+        "input": 3800,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-3",
+        "expected": {
+          "城市": "武汉",
+          "类别": "打印",
+          "优先级": "低"
+        },
+        "output": "```json\n{\n  \"城市\": \"武汉\",\n  \"类别\": \"打印\",\n  \"优先级\": \"低\"\n}\n```",
+        "input": 3800,
+        "tokens": 33,
+        "strict": false
+      },
+      {
+        "case": "retrieval-4",
+        "expected": {
+          "城市": "南京",
+          "类别": "存储",
+          "优先级": "中"
+        },
+        "output": "```json\n{\n  \"城市\": \"南京\",\n  \"类别\": \"存储\",\n  \"优先级\": \"中\"\n}\n```",
+        "input": 3800,
+        "tokens": 33,
+        "strict": false
+      },
+      {
+        "case": "retrieval-5",
+        "expected": {
+          "城市": "合肥",
+          "类别": "断网",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"合肥\", \"类别\": \"断网\", \"优先级\": \"高\"}",
+        "input": 3800,
+        "tokens": 20,
+        "strict": true
+      }
+    ]
+  },
+  "format": {
+    "total": 6,
+    "valid_json": 6,
+    "exact": 6,
+    "strict_fields": 18,
+    "fenced_exact": 0,
+    "median_output_tokens": 19.0,
+    "cases": [
+      {
+        "case": "retrieval-0",
+        "expected": {
+          "城市": "天津",
+          "类别": "散热",
+          "优先级": "低"
+        },
+        "output": "{\"城市\": \"天津\", \"类别\": \"散热\", \"优先级\": \"低\"}",
+        "input": 3820,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-1",
+        "expected": {
+          "城市": "重庆",
+          "类别": "供电",
+          "优先级": "中"
+        },
+        "output": "{\"城市\": \"重庆\", \"类别\": \"供电\", \"优先级\": \"中\"}",
+        "input": 3820,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-2",
+        "expected": {
+          "城市": "青岛",
+          "类别": "显示",
+          "优先级": "高"
+        },
+        "output": "{\n  \"城市\": \"青岛\",\n  \"类别\": \"显示\",\n  \"优先级\": \"高\"\n}",
+        "input": 3820,
+        "tokens": 28,
+        "strict": true
+      },
+      {
+        "case": "retrieval-3",
+        "expected": {
+          "城市": "武汉",
+          "类别": "打印",
+          "优先级": "低"
+        },
+        "output": "{\"城市\": \"武汉\", \"类别\": \"打印\", \"优先级\": \"低\"}",
+        "input": 3820,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-4",
+        "expected": {
+          "城市": "南京",
+          "类别": "存储",
+          "优先级": "中"
+        },
+        "output": "{\"城市\": \"南京\", \"类别\": \"存储\", \"优先级\": \"中\"}",
+        "input": 3820,
+        "tokens": 19,
+        "strict": true
+      },
+      {
+        "case": "retrieval-5",
+        "expected": {
+          "城市": "合肥",
+          "类别": "断网",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"合肥\", \"类别\": \"断网\", \"优先级\": \"高\"}",
+        "input": 3820,
+        "tokens": 20,
+        "strict": true
+      }
+    ]
+  }
+}

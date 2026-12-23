@@ -1,0 +1,54 @@
+loaded Qwen3.5 layer 1/32 (LinearAttention)
+loaded Qwen3.5 layer 2/32 (LinearAttention)
+loaded Qwen3.5 layer 3/32 (LinearAttention)
+loaded Qwen3.5 layer 4/32 (FullAttention)
+loaded Qwen3.5 layer 5/32 (LinearAttention)
+loaded Qwen3.5 layer 6/32 (LinearAttention)
+loaded Qwen3.5 layer 7/32 (LinearAttention)
+loaded Qwen3.5 layer 8/32 (FullAttention)
+loaded Qwen3.5 layer 9/32 (LinearAttention)
+loaded Qwen3.5 layer 10/32 (LinearAttention)
+loaded Qwen3.5 layer 11/32 (LinearAttention)
+loaded Qwen3.5 layer 12/32 (FullAttention)
+loaded Qwen3.5 layer 13/32 (LinearAttention)
+loaded Qwen3.5 layer 14/32 (LinearAttention)
+loaded Qwen3.5 layer 15/32 (LinearAttention)
+loaded Qwen3.5 layer 16/32 (FullAttention)
+loaded Qwen3.5 layer 17/32 (LinearAttention)
+loaded Qwen3.5 layer 18/32 (LinearAttention)
+loaded Qwen3.5 layer 19/32 (LinearAttention)
+loaded Qwen3.5 layer 20/32 (FullAttention)
+loaded Qwen3.5 layer 21/32 (LinearAttention)
+loaded Qwen3.5 layer 22/32 (LinearAttention)
+loaded Qwen3.5 layer 23/32 (LinearAttention)
+loaded Qwen3.5 layer 24/32 (FullAttention)
+loaded Qwen3.5 layer 25/32 (LinearAttention)
+loaded Qwen3.5 layer 26/32 (LinearAttention)
+loaded Qwen3.5 layer 27/32 (LinearAttention)
+loaded Qwen3.5 layer 28/32 (FullAttention)
+loaded Qwen3.5 layer 29/32 (LinearAttention)
+loaded Qwen3.5 layer 30/32 (LinearAttention)
+loaded Qwen3.5 layer 31/32 (LinearAttention)
+loaded Qwen3.5 layer 32/32 (FullAttention)
+Tuning cache at startup: /home/firefly/.cache/open_rknpu2_lm_infer; hits=186, misses=0, fallback shapes=0
+Tool call parser: tool-call-json (default; JSON or Qwen3-Coder XML in <tool_call>)
+OpenAI API listening on http://127.0.0.1:18763
+[request 0] Ready
+[request 1] Preparing · 14 prompt · 0 cached
+[request 1] Prefill [....................] 0/14 (0%) · 0 cached · -- tok/s · ETA --
+[request 1] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+Warning: Untuned shape: MTP FP16/BF16 M=1 K=2560 N=2560; using the default strategy. MTP floating projections are not supported by the current tune command.
+[request 1] Decode · 2 output · 4.0 tok/s · avg 4.0 tok/s · MTP · accepted 1/2 (50.0%) · 1.0 tok/round · 1 rounds · draft/verify 65.7/170.7 ms/round · confidence stops 0
+[request 1] Done · 2 output · 4.0 tok/s · avg 4.0 tok/s · MTP · accepted 1/2 (50.0%) · 1.0 tok/round · 1 rounds · draft/verify 65.7/170.7 ms/round · confidence stops 0
+[request 2] Preparing · 30 prompt · 0 cached
+[request 2] Prefill [....................] 0/30 (0%) · 0 cached · -- tok/s · ETA --
+[request 2] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 2] Done · 5 output · 8.5 tok/s · avg 8.5 tok/s · MTP · accepted 3/4 (75.0%) · 2.0 tok/round · 2 rounds · draft/verify 64.8/161.2 ms/round · confidence stops 0
+[request 3] Preparing · 58 prompt · 0 cached
+[request 3] Prefill [....................] 0/32 (0%) · 26 cached · -- tok/s · ETA --
+[request 3] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 3] Done · 2 output · 4.0 tok/s · avg 4.0 tok/s · MTP · accepted 1/2 (50.0%) · 1.0 tok/round · 1 rounds · draft/verify 65.2/169.8 ms/round · confidence stops 0
+[request 4] Preparing · 87 prompt · 0 cached
+[request 4] Prefill [....................] 0/33 (0%) · 54 cached · -- tok/s · ETA --
+[request 4] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 4] Done · 7 output · 12.3 tok/s · avg 12.3 tok/s · MTP · accepted 4/4 (100.0%) · 3.0 tok/round · 2 rounds · draft/verify 69.7/166.6 ms/round · confidence stops 0

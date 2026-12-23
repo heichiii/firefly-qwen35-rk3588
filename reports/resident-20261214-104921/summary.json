@@ -1,0 +1,86 @@
+{
+  "mtp2-long": {
+    "same_output": true,
+    "before": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 3.5828236199886305,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.808507329,
+      "wall_s_median": 1.1693788880074862,
+      "prepare_s_median": 0.067224815,
+      "prefill_s_median": 0.736655781,
+      "decode_s_median": 0.479541733
+    },
+    "between": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 3.73295752001286,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.814437558,
+      "wall_s_median": 1.2970074900076725,
+      "prepare_s_median": 0.072617639,
+      "prefill_s_median": 0.733807126,
+      "decode_s_median": 0.47737973
+    },
+    "after": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 3.4886833959899377,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.789171275,
+      "wall_s_median": 1.1175543239951367,
+      "prepare_s_median": 0.079283409,
+      "prefill_s_median": 0.70193777,
+      "decode_s_median": 0.475010669
+    }
+  },
+  "mtp2": {
+    "same_output": true,
+    "before": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 3.560833179988549,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.798396956,
+      "wall_s_median": 1.1433815029886318,
+      "prepare_s_median": 0.071866241,
+      "prefill_s_median": 0.724595305,
+      "decode_s_median": 0.474864236
+    },
+    "between": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 4.29175741400104,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.952442406,
+      "wall_s_median": 1.459588123994763,
+      "prepare_s_median": 0.257809391,
+      "prefill_s_median": 0.776068607,
+      "decode_s_median": 0.471070115
+    },
+    "after": {
+      "n": 3,
+      "exact": 3,
+      "total_s": 4.002641668019351,
+      "input_median": 58,
+      "cached_median": 26,
+      "output_median": 5,
+      "ttft_s_median": 0.864821944,
+      "wall_s_median": 1.3472546510020038,
+      "prepare_s_median": 0.112881277,
+      "prefill_s_median": 0.748673852,
+      "decode_s_median": 0.480792192
+    }
+  }
+}

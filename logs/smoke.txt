@@ -1,0 +1,12 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /home/firefly/models/qwen3.5-4b_w8a8_rk3588.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 16384, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Using mrope
+init_ms=5735.05
+请用中文回答：中国的首都是哪座城市？
+中国的首都是**北京**。
+
+北京位于华北平原北缘，是中国政治中心、文化中心、国际交往中心和科技创新中心。它也是中华人民共和国的国都，拥有超过 3000 年的建城史和 800 多年的建都史。
+row 0 0 22 1068.651 56 12555.784 1074.555 12554.607 13629.267 57 4758.00

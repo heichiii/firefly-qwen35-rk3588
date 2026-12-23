@@ -1,0 +1,82 @@
+{
+  "A": {
+    "n": 8,
+    "exact": 8,
+    "total_s": 56.23191930199391,
+    "input_median": 757.0,
+    "cached_median": 0.0,
+    "output_median": 19.0,
+    "ttft_s_median": 5.3254329295,
+    "wall_s_median": 7.029605099494802,
+    "prepare_s_median": 0.0145496315,
+    "prefill_s_median": 5.298906408500001,
+    "decode_s_median": 1.6911444280000003
+  },
+  "A_first": {
+    "n": 2,
+    "exact": 2,
+    "total_s": 13.969086583994795,
+    "input_median": 757.0,
+    "cached_median": 0.0,
+    "output_median": 19.0,
+    "ttft_s_median": 5.2934362215,
+    "wall_s_median": 6.984543291997397,
+    "prepare_s_median": 0.013248542,
+    "prefill_s_median": 5.265680214,
+    "decode_s_median": 1.6841817375
+  },
+  "A_next": {
+    "n": 6,
+    "exact": 6,
+    "total_s": 42.26283271799912,
+    "input_median": 757.0,
+    "cached_median": 0.0,
+    "output_median": 19.0,
+    "ttft_s_median": 5.335565047499999,
+    "wall_s_median": 7.029671269505343,
+    "prepare_s_median": 0.0145496315,
+    "prefill_s_median": 5.3069362805,
+    "decode_s_median": 1.6911444280000003
+  },
+  "B": {
+    "n": 8,
+    "exact": 8,
+    "total_s": 30.925620736990822,
+    "input_median": 757.0,
+    "cached_median": 625.0,
+    "output_median": 19.0,
+    "ttft_s_median": 1.1382530229999999,
+    "wall_s_median": 2.872644635499455,
+    "prepare_s_median": 0.001862214,
+    "prefill_s_median": 1.1276438025,
+    "decode_s_median": 1.6809461985
+  },
+  "B_first": {
+    "n": 2,
+    "exact": 2,
+    "total_s": 13.89233812999737,
+    "input_median": 757.0,
+    "cached_median": 0.0,
+    "output_median": 19.0,
+    "ttft_s_median": 5.2735591915,
+    "wall_s_median": 6.946169064998685,
+    "prepare_s_median": 0.0139820545,
+    "prefill_s_median": 5.2450921255,
+    "decode_s_median": 1.6657301855000002
+  },
+  "B_next": {
+    "n": 6,
+    "exact": 6,
+    "total_s": 17.033282606993453,
+    "input_median": 757.0,
+    "cached_median": 625.0,
+    "output_median": 19.0,
+    "ttft_s_median": 1.111666369,
+    "wall_s_median": 2.8428557310035103,
+    "prepare_s_median": 0.0018521520000000001,
+    "prefill_s_median": 1.1011834315,
+    "decode_s_median": 1.6848006355
+  },
+  "old": true,
+  "edited": true
+}

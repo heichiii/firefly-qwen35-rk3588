@@ -1,0 +1,137 @@
+{
+  "zh-design": {
+    "baseline": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 11.78167458317624,
+      "prefill_tok_s": 157.70737357569232,
+      "ttft_ms": 3473.007683,
+      "wall_ms": 14254.471647001992,
+      "accepted_proposed": [
+        [
+          57,
+          70
+        ],
+        [
+          57,
+          70
+        ]
+      ]
+    },
+    "candidate": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 12.34448633216997,
+      "prefill_tok_s": 178.41299380197879,
+      "ttft_ms": 2884.3995235,
+      "wall_ms": 13174.077783500252,
+      "accepted_proposed": [
+        [
+          75,
+          104
+        ],
+        [
+          75,
+          104
+        ]
+      ]
+    },
+    "same_output_text": false,
+    "decode_change_pct": 4.777009796191467,
+    "wall_change_pct": -7.579332929740468
+  },
+  "code": {
+    "baseline": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 10.66586879944018,
+      "prefill_tok_s": 155.82831678917177,
+      "ttft_ms": 3536.8260725,
+      "wall_ms": 15445.959055999992,
+      "accepted_proposed": [
+        [
+          50,
+          77
+        ],
+        [
+          50,
+          77
+        ]
+      ]
+    },
+    "candidate": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 11.247929096235875,
+      "prefill_tok_s": 178.68126274505215,
+      "ttft_ms": 2880.081735,
+      "wall_ms": 14172.67912099851,
+      "accepted_proposed": [
+        [
+          70,
+          114
+        ],
+        [
+          70,
+          114
+        ]
+      ]
+    },
+    "same_output_text": false,
+    "decode_change_pct": 5.45722348306259,
+    "wall_change_pct": -8.24345015019884
+  },
+  "en-method": {
+    "baseline": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 10.860881907110137,
+      "prefill_tok_s": 156.4591661470677,
+      "ttft_ms": 3601.1311534999995,
+      "wall_ms": 15296.377904500332,
+      "accepted_proposed": [
+        [
+          51,
+          75
+        ],
+        [
+          51,
+          75
+        ]
+      ]
+    },
+    "candidate": {
+      "output_tokens": [
+        128,
+        128
+      ],
+      "decode_tok_s": 12.141775779953715,
+      "prefill_tok_s": 178.64611044904922,
+      "ttft_ms": 2880.7571504999996,
+      "wall_ms": 13342.08723699885,
+      "accepted_proposed": [
+        [
+          74,
+          105
+        ],
+        [
+          74,
+          105
+        ]
+      ]
+    },
+    "same_output_text": false,
+    "decode_change_pct": 11.793645155141895,
+    "wall_change_pct": -12.776166225119944
+  }
+}

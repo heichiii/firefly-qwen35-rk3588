@@ -1,0 +1,10 @@
+{
+  "speeds": {
+    "tuned-ar": 9.50121280897973,
+    "tuned-dual": 11.575701476676635,
+    "tuned-k2": 11.723027574180756,
+    "tuned-k3": 11.118208721678673,
+    "no-checkpoints": 12.529980076350986
+  },
+  "candidate": "no-checkpoints"
+}

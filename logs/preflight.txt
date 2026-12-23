@@ -1,0 +1,77 @@
+2026-11-30T16:21:10+00:00
+Linux firefly 6.1.118 #188 SMP Tue Jul  1 15:58:07 CST 2025 aarch64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+uid=1000(firefly) gid=1000(firefly) groups=1000(firefly),4(adm),20(dialout),24(cdrom),27(sudo),29(audio),30(dip),44(video),46(plugdev),50(staff),100(users),105(netdev),106(bluetooth),999(systemd-journal),1001(pulse-access)
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+/dev/mmcblk0p7 24999165952 4225015808 19478323200  18% /userdata
+overlayroot    24999165952 4225015808 19478323200  18% /
+               total        used        free      shared  buff/cache   available
+Mem:     16722251776   646602752 15605018624     2748416   639848448 16075649024
+Swap:              0           0           0
+total 0
+drwxr-xr-x  2 root root        120 Nov 30 15:38 by-path
+crw-rw----+ 1 root video  226,   0 Nov 30 15:38 card0
+crw-rw----+ 1 root video  226,   1 Nov 30 15:38 card1
+crw-rw----+ 1 root render 226, 128 Nov 30 15:38 renderD128
+crw-rw----+ 1 root render 226, 129 Nov 30 15:38 renderD129
+RKNPU driver: v0.9.8
+NPU load:  Core0:  0%, Core1:  0%, Core2:  0%,
+/usr/lib/librknnrt.so
+/home/firefly/prj/llm-rk3588/librkllmrt.so
+/home/firefly/prj/llm-rk3588/rkllm.h
+/sys/class/devfreq/dmc
+governor dmc_ondemand
+cur_freq 534000000
+/sys/class/devfreq/fb000000.gpu
+governor simple_ondemand
+cur_freq 300000000
+/sys/class/devfreq/fdab0000.npu
+governor rknpu_ondemand
+cur_freq 1000000000
+/sys/class/devfreq/fdbd0000.rkvenc-core
+governor venc_ondemand
+cur_freq 786431991
+/sys/class/devfreq/fdbe0000.rkvenc-core
+governor venc_ondemand
+cur_freq 786431991
+/sys/class/devfreq/fdd90000.vop
+governor vop2_ondemand
+cur_freq 750000000
+/sys/devices/system/cpu/cpufreq/policy0
+scaling_governor ondemand
+scaling_cur_freq 1008000
+/sys/devices/system/cpu/cpufreq/policy4
+scaling_governor ondemand
+scaling_cur_freq 600000
+/sys/devices/system/cpu/cpufreq/policy6
+scaling_governor ondemand
+scaling_cur_freq 600000
+/sys/class/thermal/thermal_zone0
+type soc-thermal
+temp 28692
+/sys/class/thermal/thermal_zone1
+type bigcore0-thermal
+temp 27769
+/sys/class/thermal/thermal_zone2
+type bigcore1-thermal
+temp 27769
+/sys/class/thermal/thermal_zone3
+type littlecore-thermal
+temp 28692
+/sys/class/thermal/thermal_zone4
+type center-thermal
+temp 27769
+/sys/class/thermal/thermal_zone5
+type gpu-thermal
+temp 27769
+/sys/class/thermal/thermal_zone6
+type npu-thermal
+temp 27769

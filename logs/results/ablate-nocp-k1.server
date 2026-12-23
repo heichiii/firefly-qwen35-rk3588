@@ -1,0 +1,66 @@
+loaded Qwen3.5 layer 1/32 (LinearAttention)
+loaded Qwen3.5 layer 2/32 (LinearAttention)
+loaded Qwen3.5 layer 3/32 (LinearAttention)
+loaded Qwen3.5 layer 4/32 (FullAttention)
+loaded Qwen3.5 layer 5/32 (LinearAttention)
+loaded Qwen3.5 layer 6/32 (LinearAttention)
+loaded Qwen3.5 layer 7/32 (LinearAttention)
+loaded Qwen3.5 layer 8/32 (FullAttention)
+loaded Qwen3.5 layer 9/32 (LinearAttention)
+loaded Qwen3.5 layer 10/32 (LinearAttention)
+loaded Qwen3.5 layer 11/32 (LinearAttention)
+loaded Qwen3.5 layer 12/32 (FullAttention)
+loaded Qwen3.5 layer 13/32 (LinearAttention)
+loaded Qwen3.5 layer 14/32 (LinearAttention)
+loaded Qwen3.5 layer 15/32 (LinearAttention)
+loaded Qwen3.5 layer 16/32 (FullAttention)
+loaded Qwen3.5 layer 17/32 (LinearAttention)
+loaded Qwen3.5 layer 18/32 (LinearAttention)
+loaded Qwen3.5 layer 19/32 (LinearAttention)
+loaded Qwen3.5 layer 20/32 (FullAttention)
+loaded Qwen3.5 layer 21/32 (LinearAttention)
+loaded Qwen3.5 layer 22/32 (LinearAttention)
+loaded Qwen3.5 layer 23/32 (LinearAttention)
+loaded Qwen3.5 layer 24/32 (FullAttention)
+loaded Qwen3.5 layer 25/32 (LinearAttention)
+loaded Qwen3.5 layer 26/32 (LinearAttention)
+loaded Qwen3.5 layer 27/32 (LinearAttention)
+loaded Qwen3.5 layer 28/32 (FullAttention)
+loaded Qwen3.5 layer 29/32 (LinearAttention)
+loaded Qwen3.5 layer 30/32 (LinearAttention)
+loaded Qwen3.5 layer 31/32 (LinearAttention)
+loaded Qwen3.5 layer 32/32 (FullAttention)
+Tuning cache at startup: /home/firefly/.cache/open_rknpu2_lm_infer; hits=143, misses=0, fallback shapes=0
+Tool call parser: tool-call-json (default; JSON or Qwen3-Coder XML in <tool_call>)
+OpenAI API listening on http://127.0.0.1:18761
+[request 0] Ready
+[request 1] Preparing · 512 prompt · 0 cached
+[request 1] Prefill [....................] 0/512 (0%) · 0 cached · 0.0 tok/s · ETA --
+Warning: Untuned shape: MTP FP16/BF16 M=128 K=2560 N=2560; using the default strategy. MTP floating projections are not supported by the current tune command.
+[request 1] Prefill [##########..........] 256/512 (50%) · 0 cached · 171.3 tok/s · ETA 1.5s
+[request 1] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 1] Decode · 58 output · 9.7 tok/s · avg 11.1 tok/s · MTP · accepted 25/32 (78.1%) · 1.8 tok/round · 32 rounds · draft/verify 30.8/122.4 ms/round · confidence stops 0
+[request 1] Decode · 116 output · 11.7 tok/s · avg 11.3 tok/s · MTP · accepted 51/64 (79.7%) · 1.8 tok/round · 64 rounds · draft/verify 30.7/121.9 ms/round · confidence stops 0
+2026-11-30T21:49:46.018651Z  INFO open_rknpu2_lm_infer::engine: generation finished prompt_tokens=512 cached_tokens=0 completion_tokens=128 timings={"queue_ms":0.013127,"prepare_ms":396.587834,"prefill_ms":2987.51599,"common_prefix_tokens":0,"cache_restore_ms":25.572452,"prefix_recompute_tokens":0,"ttft_ms":3410.257911,"decode_ms":11330.188473,"decode_model_ms":11328.822182999998,"decode_calls":71,"decode_tokens_per_second":11.210344548489417,"mtp_proposed":71,"mtp_accepted":56,"spec_proposed":71,"spec_accepted":56,"spec_draft_attempts":71,"spec_confidence_stops":0,"spec_acceptance":0.7887323943661971,"spec_accept_length":1.7887323943661972,"spec_draft_ms":2177.0621670000005,"spec_verify_ms":8654.226793,"spec_repair_ms":415.8888849999999,"mtp_draft_attempts":71,"mtp_confidence_stops":0,"mtp_accepted_per_attempt":0.7887323943661971,"accepted_prefix_histogram":[15,56],"spec_rounds":71,"verify_input_rows":142,"verify_physical_rows":142,"target_consumed_tokens":639,"decode_consumed_tokens":127,"emitted_tokens":128,"replay_rows":15,"draft_repair_rows":127,"fallback_reason":null,"mtp_draft_ms":2177.0621670000005,"mtp_verify_ms":8654.226793,"mtp_repair_ms":415.8888849999999,"generation_ms":14739.940589} prefix_checkpoint_count=0 prefix_checkpoint_bytes=0 prefix_checkpoint_hits=0 prefix_checkpoint_save_ms=0.0 tune_cache_hits=143 tune_cache_misses=232 tune_calls=0 weight_reload_calls=0 weight_profile_creations=125 strategy_fallback_calls=0 strategy_fallbacks=0
+[request 1] Done · 128 output · 10.7 tok/s · avg 11.2 tok/s · MTP · accepted 56/71 (78.9%) · 1.8 tok/round · 71 rounds · draft/verify 30.7/121.9 ms/round · confidence stops 0
+[request 2] Preparing · 512 prompt · 0 cached
+[request 2] Prefill [....................] 0/512 (0%) · 0 cached · -- tok/s · ETA --
+[request 2] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 2] Decode · 62 output · 11.1 tok/s · avg 11.5 tok/s · MTP · accepted 27/34 (79.4%) · 1.8 tok/round · 34 rounds · draft/verify 30.1/118.9 ms/round · confidence stops 0
+[request 2] Decode · 123 output · 12.2 tok/s · avg 11.6 tok/s · MTP · accepted 54/68 (79.4%) · 1.8 tok/round · 68 rounds · draft/verify 29.8/117.9 ms/round · confidence stops 0
+2026-11-30T21:49:59.969734Z  INFO open_rknpu2_lm_infer::engine: generation finished prompt_tokens=512 cached_tokens=0 completion_tokens=128 timings={"queue_ms":0.015460000000000002,"prepare_ms":1.978264,"prefill_ms":2957.307657,"common_prefix_tokens":0,"cache_restore_ms":11.987424,"prefix_recompute_tokens":0,"ttft_ms":2971.8211439999995,"decode_ms":10974.537446999999,"decode_model_ms":10973.238534999997,"decode_calls":71,"decode_tokens_per_second":11.57361152725548,"mtp_proposed":71,"mtp_accepted":56,"spec_proposed":71,"spec_accepted":56,"spec_draft_attempts":71,"spec_confidence_stops":0,"spec_acceptance":0.7887323943661971,"spec_accept_length":1.7887323943661972,"spec_draft_ms":2114.797333,"spec_verify_ms":8367.439563999998,"spec_repair_ms":409.74960899999996,"mtp_draft_attempts":71,"mtp_confidence_stops":0,"mtp_accepted_per_attempt":0.7887323943661971,"accepted_prefix_histogram":[15,56],"spec_rounds":71,"verify_input_rows":142,"verify_physical_rows":142,"target_consumed_tokens":639,"decode_consumed_tokens":127,"emitted_tokens":128,"replay_rows":15,"draft_repair_rows":127,"fallback_reason":null,"mtp_draft_ms":2114.797333,"mtp_verify_ms":8367.439563999998,"mtp_repair_ms":409.74960899999996,"generation_ms":13945.888382} prefix_checkpoint_count=0 prefix_checkpoint_bytes=0 prefix_checkpoint_hits=0 prefix_checkpoint_save_ms=0.0 tune_cache_hits=143 tune_cache_misses=460 tune_calls=0 weight_reload_calls=0 weight_profile_creations=125 strategy_fallback_calls=0 strategy_fallbacks=0
+[request 2] Done · 128 output · 11.1 tok/s · avg 11.6 tok/s · MTP · accepted 56/71 (78.9%) · 1.8 tok/round · 71 rounds · draft/verify 29.8/117.9 ms/round · confidence stops 0
+[request 3] Preparing · 512 prompt · 0 cached
+[request 3] Prefill [....................] 0/512 (0%) · 0 cached · -- tok/s · ETA --
+[request 3] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 3] Decode · 62 output · 11.2 tok/s · avg 11.7 tok/s · MTP · accepted 27/34 (79.4%) · 1.8 tok/round · 34 rounds · draft/verify 29.6/116.8 ms/round · confidence stops 0
+[request 3] Decode · 123 output · 12.2 tok/s · avg 11.7 tok/s · MTP · accepted 54/68 (79.4%) · 1.8 tok/round · 68 rounds · draft/verify 29.6/116.9 ms/round · confidence stops 0
+2026-11-30T21:50:13.782863Z  INFO open_rknpu2_lm_infer::engine: generation finished prompt_tokens=512 cached_tokens=0 completion_tokens=128 timings={"queue_ms":0.009918,"prepare_ms":1.9683449999999998,"prefill_ms":2908.690276,"common_prefix_tokens":0,"cache_restore_ms":11.933752,"prefix_recompute_tokens":0,"ttft_ms":2923.141049,"decode_ms":10886.722916,"decode_model_ms":10885.444129000001,"decode_calls":71,"decode_tokens_per_second":11.666956211888337,"mtp_proposed":71,"mtp_accepted":56,"spec_proposed":71,"spec_accepted":56,"spec_draft_attempts":71,"spec_confidence_stops":0,"spec_acceptance":0.7887323943661971,"spec_accept_length":1.7887323943661972,"spec_draft_ms":2098.5453610000004,"spec_verify_ms":8298.021836,"spec_repair_ms":407.65146200000004,"mtp_draft_attempts":71,"mtp_confidence_stops":0,"mtp_accepted_per_attempt":0.7887323943661971,"accepted_prefix_histogram":[15,56],"spec_rounds":71,"verify_input_rows":142,"verify_physical_rows":142,"target_consumed_tokens":639,"decode_consumed_tokens":127,"emitted_tokens":128,"replay_rows":15,"draft_repair_rows":127,"fallback_reason":null,"mtp_draft_ms":2098.5453610000004,"mtp_verify_ms":8298.021836,"mtp_repair_ms":407.65146200000004,"generation_ms":13809.395214} prefix_checkpoint_count=0 prefix_checkpoint_bytes=0 prefix_checkpoint_hits=0 prefix_checkpoint_save_ms=0.0 tune_cache_hits=143 tune_cache_misses=688 tune_calls=0 weight_reload_calls=0 weight_profile_creations=125 strategy_fallback_calls=0 strategy_fallbacks=0
+[request 3] Done · 128 output · 11.1 tok/s · avg 11.7 tok/s · MTP · accepted 56/71 (78.9%) · 1.8 tok/round · 71 rounds · draft/verify 29.6/116.9 ms/round · confidence stops 0
+[request 4] Preparing · 512 prompt · 0 cached
+[request 4] Prefill [....................] 0/512 (0%) · 0 cached · -- tok/s · ETA --
+[request 4] Decode · 0 output · -- tok/s · avg -- tok/s · MTP · accepted 0/0 (--%) · -- tok/round · 0 rounds · draft/verify --/-- ms/round · confidence stops 0
+[request 4] Decode · 62 output · 11.2 tok/s · avg 11.7 tok/s · MTP · accepted 27/34 (79.4%) · 1.8 tok/round · 34 rounds · draft/verify 29.5/116.4 ms/round · confidence stops 0
+[request 4] Decode · 123 output · 12.1 tok/s · avg 11.7 tok/s · MTP · accepted 54/68 (79.4%) · 1.8 tok/round · 68 rounds · draft/verify 29.5/116.8 ms/round · confidence stops 0
+2026-11-30T21:50:27.573641Z  INFO open_rknpu2_lm_infer::engine: generation finished prompt_tokens=512 cached_tokens=0 completion_tokens=128 timings={"queue_ms":0.007293,"prepare_ms":1.9651370000000001,"prefill_ms":2895.620086,"common_prefix_tokens":0,"cache_restore_ms":11.930252000000001,"prefix_recompute_tokens":0,"ttft_ms":2910.0606500000004,"decode_ms":10877.564332,"decode_model_ms":10876.333972999999,"decode_calls":71,"decode_tokens_per_second":11.676728603155409,"mtp_proposed":71,"mtp_accepted":56,"spec_proposed":71,"spec_accepted":56,"spec_draft_attempts":71,"spec_confidence_stops":0,"spec_acceptance":0.7887323943661971,"spec_accept_length":1.7887323943661972,"spec_draft_ms":2096.030084,"spec_verify_ms":8289.612908000001,"spec_repair_ms":409.1058519999999,"mtp_draft_attempts":71,"mtp_confidence_stops":0,"mtp_accepted_per_attempt":0.7887323943661971,"accepted_prefix_histogram":[15,56],"spec_rounds":71,"verify_input_rows":142,"verify_physical_rows":142,"target_consumed_tokens":639,"decode_consumed_tokens":127,"emitted_tokens":128,"replay_rows":15,"draft_repair_rows":127,"fallback_reason":null,"mtp_draft_ms":2096.030084,"mtp_verify_ms":8289.612908000001,"mtp_repair_ms":409.1058519999999,"generation_ms":13787.159732} prefix_checkpoint_count=0 prefix_checkpoint_bytes=0 prefix_checkpoint_hits=0 prefix_checkpoint_save_ms=0.0 tune_cache_hits=143 tune_cache_misses=916 tune_calls=0 weight_reload_calls=0 weight_profile_creations=125 strategy_fallback_calls=0 strategy_fallbacks=0
+[request 4] Done · 128 output · 11.1 tok/s · avg 11.7 tok/s · MTP · accepted 56/71 (78.9%) · 1.8 tok/round · 71 rounds · draft/verify 29.5/116.8 ms/round · confidence stops 0

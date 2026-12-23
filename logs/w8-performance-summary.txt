@@ -1,0 +1,6 @@
+metric median min max
+prefill_tok_s 58.769 57.899 58.883
+decode_tok_s 6.033 5.853 6.051
+ttft_ms 2178.788 2174.585 2211.514
+total_ms 12629.134 12591.632 12976.055
+sdk_memory_MB 4758.180 4758.180 4758.180

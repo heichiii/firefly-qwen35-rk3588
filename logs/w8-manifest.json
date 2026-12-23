@@ -1,0 +1,38 @@
+[
+  {
+    "type": "file",
+    "oid": "4440df81a925102a257a55a6c3d77c991f9d728d",
+    "size": 1606,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "230f7043ff0e054ad4dd732396e440d92bad1987",
+    "size": 6284,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "e03f3033c1499455d002d09231b635e1cd9f28e4",
+    "size": 704579761,
+    "lfs": {
+      "oid": "36648344b174e5681b26004f5b9d417fc38b30e119836645f683cd174fbada60",
+      "size": 704579761,
+      "pointerSize": 134
+    },
+    "xetHash": "8d29e7d3076944068d23e7a976290951a5e19130342fe505d3663bda0056f74f",
+    "path": "qwen3.5-4b_vision_rk3588.rknn"
+  },
+  {
+    "type": "file",
+    "oid": "7cdcbaf71771a720a22a2004f5a17ba02ca889d7",
+    "size": 5578247044,
+    "lfs": {
+      "oid": "31ebf6a003675c82c72a2893bf46136720a0ae052a40bb12814e1bf67314b8ca",
+      "size": 5578247044,
+      "pointerSize": 135
+    },
+    "xetHash": "64518d2313a8bba390bfebd4cb1fae9a37998da6cfd20e4eda1105a1e0c57241",
+    "path": "qwen3.5-4b_w8a8_rk3588.rkllm"
+  }
+]

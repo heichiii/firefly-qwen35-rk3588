@@ -1,0 +1,45 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /home/firefly/models/qwen3.5-4b_w8a8_rk3588.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 16384, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Using mrope
+init_ms=3807.43
+
+row 0 0 128 2199.879 63 10904.436 2201.445 10904.516 13106.046 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 1 0 128 2213.356 63 10872.073 2214.134 10872.917 13087.123 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 2 0 128 2208.726 63 10848.307 2209.503 10849.119 13058.694 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 3 0 128 2210.741 63 10763.660 2211.514 10764.472 12976.055 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 4 0 128 2201.940 63 10440.615 2202.717 10441.458 12644.223 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 5 0 128 2176.608 63 10435.592 2177.379 10436.403 12613.856 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 6 0 128 2174.811 63 10425.705 2175.579 10426.514 12602.150 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 7 0 128 2174.958 63 10573.723 2175.723 10574.537 12750.328 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 8 0 128 2173.817 63 10458.474 2174.585 10459.309 12633.963 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 9 0 128 2181.854 63 10438.047 2182.619 10438.870 12621.539 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 10 0 128 2178.543 63 10411.418 2179.320 10412.244 12591.632 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 11 0 128 2177.487 63 10458.058 2178.255 10458.870 12637.192 64 4758.18
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=191(matched=128) input=128. Cache cleared.
+
+row 12 0 128 2179.046 63 10443.674 2179.815 10444.422 12624.305 64 4758.18

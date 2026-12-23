@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "temperature_peak_C": 82.23,
+    "temperature_median_C": 76.692,
+    "temperature_samples": 589
+  },
+  "candidate": {
+    "temperature_peak_C": 85.0,
+    "temperature_median_C": 79.461,
+    "temperature_samples": 590
+  },
+  "no-checkpoints": {
+    "decode_tok_s": 12.59561907668169,
+    "prefill_tok_s": 175.59452760813315,
+    "ttft_ms": 2930.3206395,
+    "wall_ms": 13007.136218499909
+  },
+  "tuned-dual": {
+    "decode_tok_s": 11.535423122159607,
+    "prefill_tok_s": 156.69181611435306,
+    "ttft_ms": 3422.4566670000004,
+    "wall_ms": 14420.202683999833
+  }
+}

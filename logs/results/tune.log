@@ -1,0 +1,1844 @@
+Tuning: loading model; cache=/home/firefly/.cache/open_rknpu2_lm_infer (existing entries are reused)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=579.6us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=579.6us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=579.6us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=571.4us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=571.4us
+Tuning W4 done: 1.04s, best=571.4us
+Tuning W8: M=1 K=2560 N=64 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k2560-n64-kt2048.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2048 Nt=32
+autotune: total layout=normal Kt=2048 Nt=32 60.67 us
+autotune: total layout=native Kt=2048 Nt=32 60.96 us
+Tuning W8 done: 0.00s, best=60.7us
+Tuning W8: M=128 K=2560 N=64 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k2560-n64-kt2048.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2048 Nt=32
+autotune: total layout=normal Kt=2048 Nt=32 265.25 us
+autotune: total layout=native Kt=2048 Nt=32 200.59 us
+autotune: total layout=pn8 Kt=2048 Nt=32 187.27 us
+autotune: total layout=pn16 Kt=2048 Nt=32 262.04 us
+autotune: total layout=pc8 Kt=2048 Nt=32 346.82 us
+autotune: total layout=p8 Kt=2048 Nt=32 182.41 us
+autotune: total layout=p16 Kt=2048 Nt=32 183.09 us
+Tuning W8 done: 0.03s, best=182.4us
+Tuning W8: M=1 K=2560 N=64 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k2560-n64-kt2560.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2560 Nt=32
+autotune: total layout=normal Kt=2560 Nt=32 40.06 us
+autotune: total layout=native Kt=2560 Nt=32 40.45 us
+Tuning W8 done: 0.00s, best=40.1us
+Tuning W8: M=128 K=2560 N=64 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k2560-n64-kt2560.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2560 Nt=32
+autotune: total layout=normal Kt=2560 Nt=32 272.73 us
+autotune: total layout=native Kt=2560 Nt=32 218.19 us
+autotune: total layout=pn16 Kt=2560 Nt=32 192.32 us
+autotune: total layout=pc8 Kt=2560 Nt=32 266.61 us
+autotune: total layout=p16 Kt=2560 Nt=32 189.89 us
+Tuning W8 done: 0.02s, best=189.9us
+Tuning W4: M=1 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=210.0us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=206.8us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.1s best=206.5us
+Tuning W4 done: 0.33s, best=206.5us
+Tuning W4: M=1 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=883.5us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=868.6us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=859.1us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=835.6us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=835.6us
+Tuning W4 done: 1.46s, best=835.6us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=465.4us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=451.5us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=443.6us
+Tuning W4 done: 0.69s, best=443.6us
+loaded Qwen3.5 layer 1/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=588.2us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=588.2us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=581.9us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=556.2us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=555.8us
+Tuning W4 done: 1.03s, best=555.8us
+Tuning W4: M=1 K=4096 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=214.4us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=214.4us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=214.4us
+Tuning W4 done: 0.34s, best=214.4us
+Tuning W8: M=1 K=9216 N=2560 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k9216-n2560-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=864
+autotune: total layout=normal Kt=2048 Nt=448 1088.40 us
+autotune: total layout=normal Kt=2048 Nt=864 1115.24 us
+autotune: total layout=native Kt=2048 Nt=448 982.33 us
+autotune: total layout=native Kt=2048 Nt=864 910.37 us
+Tuning W8 done: 0.18s, best=910.4us
+Tuning W8: M=128 K=9216 N=2560 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k9216-n2560-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=864
+autotune: total layout=normal Kt=2048 Nt=448 3598.33 us
+autotune: total layout=normal Kt=2048 Nt=864 3198.03 us
+autotune: total layout=native Kt=2048 Nt=448 3709.56 us
+autotune: total layout=native Kt=2048 Nt=864 3599.30 us
+autotune: total layout=pn8 Kt=2048 Nt=448 2914.60 us
+autotune: total layout=pn8 Kt=2048 Nt=864 2845.18 us
+autotune: total layout=pn16 Kt=2048 Nt=448 2864.33 us
+autotune: total layout=pn16 Kt=2048 Nt=864 2754.26 us
+autotune: total layout=pc8 Kt=2048 Nt=448 3852.98 us
+autotune: total layout=pc8 Kt=2048 Nt=864 3216.99 us
+autotune: total layout=p8 Kt=2048 Nt=448 2950.96 us
+autotune: total layout=p8 Kt=2048 Nt=864 2780.71 us
+Tuning W8 done: 0.83s, best=2754.3us
+Tuning W8: M=1 K=9216 N=2560 Ktile=3072, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k9216-n2560-kt3072.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=3072 Nt=864
+autotune: total layout=normal Kt=3072 Nt=448 881.21 us
+autotune: total layout=normal Kt=3072 Nt=864 839.49 us
+autotune: total layout=native Kt=3072 Nt=448 881.01 us
+autotune: total layout=native Kt=3072 Nt=864 842.51 us
+Tuning W8 done: 0.17s, best=839.5us
+Tuning W8: M=128 K=9216 N=2560 Ktile=3072, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k9216-n2560-kt3072.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=3072 Nt=864
+autotune: total layout=normal Kt=3072 Nt=448 4470.10 us
+autotune: total layout=normal Kt=3072 Nt=864 4009.42 us
+autotune: total layout=native Kt=3072 Nt=448 5303.18 us
+autotune: total layout=native Kt=3072 Nt=864 4852.80 us
+autotune: total layout=pn16 Kt=3072 Nt=448 3456.66 us
+autotune: total layout=pn16 Kt=3072 Nt=864 3238.18 us
+autotune: total layout=pc8 Kt=3072 Nt=448 4295.38 us
+autotune: total layout=pc8 Kt=3072 Nt=864 3687.78 us
+Tuning W8 done: 0.67s, best=3238.2us
+Tuning W8: M=1 K=9216 N=2560 Ktile=4096, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k9216-n2560-kt4096.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=4096 Nt=864
+autotune: total layout=normal Kt=4096 Nt=448 889.28 us
+autotune: total layout=normal Kt=4096 Nt=864 856.70 us
+autotune: total layout=native Kt=4096 Nt=448 877.61 us
+autotune: total layout=native Kt=4096 Nt=864 855.83 us
+Tuning W8 done: 0.17s, best=855.8us
+Tuning W8: M=128 K=9216 N=2560 Ktile=4096, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k9216-n2560-kt4096.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=4096 Nt=864
+autotune: total layout=normal Kt=4096 Nt=448 4604.47 us
+autotune: total layout=normal Kt=4096 Nt=864 4015.74 us
+autotune: total layout=native Kt=4096 Nt=448 5164.23 us
+autotune: total layout=native Kt=4096 Nt=864 4737.39 us
+autotune: total layout=pn16 Kt=4096 Nt=448 3830.13 us
+autotune: total layout=pn16 Kt=4096 Nt=864 3688.95 us
+autotune: total layout=pc8 Kt=4096 Nt=448 4607.10 us
+autotune: total layout=pc8 Kt=4096 Nt=864 3997.27 us
+Tuning W8 done: 0.69s, best=3688.9us
+loaded Qwen3.5 layer 2/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=898.7us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=852.6us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=851.7us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=851.7us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=834.4us
+Tuning W4 done: 1.45s, best=834.4us
+loaded Qwen3.5 layer 3/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1824, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=546.5us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=493.4us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=471.6us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=471.6us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=467.7us
+Tuning W4 done: 0.81s, best=467.7us
+Tuning W4: M=1 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=215.3us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=215.3us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=215.3us
+Tuning W4 done: 0.35s, best=215.3us
+loaded Qwen3.5 layer 4/32 (FullAttention)
+loaded Qwen3.5 layer 5/32 (LinearAttention)
+loaded Qwen3.5 layer 6/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=246.5us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=207.7us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=206.1us
+Tuning W4 done: 0.34s, best=206.1us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=463.8us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=444.2us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.3s best=444.2us
+Tuning W4 done: 0.67s, best=444.2us
+loaded Qwen3.5 layer 7/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=562.6us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=509.7us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=503.9us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=459.3us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=459.3us
+Tuning W4 done: 0.81s, best=459.3us
+loaded Qwen3.5 layer 8/32 (FullAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=644.7us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=587.8us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=580.1us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=575.9us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=575.2us
+Tuning W4 done: 1.03s, best=575.2us
+loaded Qwen3.5 layer 9/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=645.8us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=592.7us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=585.6us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=581.2us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=578.1us
+Tuning W4 done: 1.03s, best=578.1us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=466.1us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=459.1us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=459.1us
+Tuning W4 done: 0.70s, best=459.1us
+loaded Qwen3.5 layer 10/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=817.2us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=817.2us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=810.5us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.7s best=805.7us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=805.7us
+Tuning W4 done: 1.43s, best=805.7us
+loaded Qwen3.5 layer 11/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=480.8us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.3s best=469.8us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=463.9us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=458.9us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.4s best=458.1us
+Tuning W4 done: 0.79s, best=458.1us
+loaded Qwen3.5 layer 12/32 (FullAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1568, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1568 limit=1568 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=603.7us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.4s best=592.1us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=586.3us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=583.9us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=582.2us
+Tuning W4 done: 1.02s, best=582.2us
+loaded Qwen3.5 layer 13/32 (LinearAttention)
+loaded Qwen3.5 layer 14/32 (LinearAttention)
+loaded Qwen3.5 layer 15/32 (LinearAttention)
+loaded Qwen3.5 layer 16/32 (FullAttention)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=441.3us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=434.2us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.3s best=434.2us
+Tuning W4 done: 0.67s, best=434.2us
+loaded Qwen3.5 layer 17/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=564.5us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.4s best=564.0us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=554.6us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=550.5us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.5s best=548.2us
+Tuning W4 done: 1.01s, best=548.2us
+Tuning W8: M=1 K=2560 N=64 Ktile=2048, cache hit (60.7us)
+Tuning W8: M=128 K=2560 N=64 Ktile=2048, cache hit (182.4us)
+Tuning W8: M=1 K=2560 N=64 Ktile=2560, cache hit (40.1us)
+Tuning W8: M=128 K=2560 N=64 Ktile=2560, cache hit (189.9us)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=244.1us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=205.0us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=201.8us
+Tuning W4 done: 0.34s, best=201.8us
+Tuning W4: M=1 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=888.8us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=849.6us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=834.9us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.7s best=830.8us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=821.6us
+Tuning W4 done: 1.45s, best=821.6us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=466.6us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=461.5us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=460.0us
+Tuning W4 done: 0.69s, best=460.0us
+loaded Qwen3.5 layer 18/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=233.5us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=205.4us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=205.4us
+Tuning W4 done: 0.34s, best=205.4us
+Tuning W4: M=1 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=891.1us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=857.6us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=841.0us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=834.9us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=831.7us
+Tuning W4 done: 1.46s, best=831.7us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=460.4us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=454.4us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.3s best=454.4us
+Tuning W4 done: 0.67s, best=454.4us
+loaded Qwen3.5 layer 19/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=560.9us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=506.7us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=502.2us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=497.1us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=493.8us
+Tuning W4 done: 0.81s, best=493.8us
+Tuning W4: M=1 K=4096 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=232.4us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=204.9us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=204.9us
+Tuning W4 done: 0.35s, best=204.9us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=462.1us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=453.3us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=453.3us
+Tuning W4 done: 0.68s, best=453.3us
+loaded Qwen3.5 layer 20/32 (FullAttention)
+loaded Qwen3.5 layer 21/32 (LinearAttention)
+loaded Qwen3.5 layer 22/32 (LinearAttention)
+loaded Qwen3.5 layer 23/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=480.0us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.3s best=471.2us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=462.6us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=460.2us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.4s best=457.7us
+Tuning W4 done: 0.79s, best=457.7us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=468.5us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=461.0us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=432.6us
+Tuning W4 done: 0.70s, best=432.6us
+loaded Qwen3.5 layer 24/32 (FullAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=208.0us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=208.0us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=208.0us
+Tuning W4 done: 0.34s, best=208.0us
+Tuning W4: M=1 K=2560 N=18432 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=902.6us
+W4 M=1 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=857.3us
+W4 M=1 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=846.4us
+W4 M=1 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=840.7us
+W4 M=1 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=812.7us
+Tuning W4 done: 1.47s, best=812.7us
+loaded Qwen3.5 layer 25/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1952, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1952 limit=1952 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=207.3us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=207.3us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=207.3us
+Tuning W4 done: 0.34s, best=207.3us
+loaded Qwen3.5 layer 26/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=565.2us
+W4 M=1 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=565.2us
+W4 M=1 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=565.2us
+W4 M=1 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=565.2us
+W4 M=1 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=546.8us
+Tuning W4 done: 1.03s, best=546.8us
+loaded Qwen3.5 layer 27/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=490.5us
+W4 M=1 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.3s best=470.2us
+W4 M=1 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=470.2us
+W4 M=1 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=470.2us
+W4 M=1 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.4s best=470.2us
+Tuning W4 done: 0.79s, best=470.2us
+Tuning W4: M=1 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=468.6us
+W4 M=1 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=462.2us
+W4 M=1 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.3s best=462.2us
+Tuning W4 done: 0.67s, best=462.2us
+loaded Qwen3.5 layer 28/32 (FullAttention)
+Tuning W8: M=1 K=9216 N=2560 Ktile=2048, cache hit (910.4us)
+Tuning W8: M=128 K=9216 N=2560 Ktile=2048, cache hit (2754.3us)
+Tuning W8: M=1 K=9216 N=2560 Ktile=3072, cache hit (839.5us)
+Tuning W8: M=128 K=9216 N=2560 Ktile=3072, cache hit (3238.2us)
+Tuning W8: M=1 K=9216 N=2560 Ktile=4096, cache hit (855.8us)
+Tuning W8: M=128 K=9216 N=2560 Ktile=4096, cache hit (3688.9us)
+loaded Qwen3.5 layer 29/32 (LinearAttention)
+loaded Qwen3.5 layer 30/32 (LinearAttention)
+loaded Qwen3.5 layer 31/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=2048, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=2048 limit=2048 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=1 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=1 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=241.0us
+W4 M=1 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=200.7us
+W4 M=1 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.1s best=200.7us
+Tuning W4 done: 0.33s, best=200.7us
+loaded Qwen3.5 layer 32/32 (FullAttention)
+Tuning W8: M=1 K=2560 N=248320 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k2560-n248320-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=3072
+autotune: total layout=normal Kt=2048 Nt=1536 20560.68 us
+autotune: total layout=normal Kt=2048 Nt=3072 20451.68 us
+autotune: total layout=native Kt=2048 Nt=1536 20529.47 us
+autotune: total layout=native Kt=2048 Nt=3072 20426.01 us
+Tuning W8 done: 4.93s, best=20426.0us
+Tuning W8: M=128 K=2560 N=248320 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k2560-n248320-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=3072
+autotune: total layout=normal Kt=2048 Nt=1536 99892.96 us
+autotune: total layout=normal Kt=2048 Nt=3072 92693.88 us
+autotune: total layout=native Kt=2048 Nt=1536 106473.27 us
+autotune: total layout=native Kt=2048 Nt=3072 105292.79 us
+autotune: total layout=pn8 Kt=2048 Nt=1536 89630.03 us
+autotune: total layout=pn8 Kt=2048 Nt=3072 90202.04 us
+autotune: total layout=pn16 Kt=2048 Nt=1536 93243.14 us
+autotune: total layout=pn16 Kt=2048 Nt=3072 90833.46 us
+Tuning W8 done: 25.05s, best=89630.0us
+Tuning W8: M=1 K=2560 N=248320 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m1-k2560-n248320-kt2560.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2560 Nt=3072
+autotune: total layout=normal Kt=2560 Nt=1536 20262.37 us
+autotune: total layout=normal Kt=2560 Nt=3072 20193.53 us
+autotune: total layout=native Kt=2560 Nt=1536 20291.44 us
+autotune: total layout=native Kt=2560 Nt=3072 20296.60 us
+Tuning W8 done: 4.90s, best=20193.5us
+Tuning W8: M=128 K=2560 N=248320 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m128-k2560-n248320-kt2560.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2560 Nt=3072
+autotune: total layout=normal Kt=2560 Nt=1536 103703.74 us
+autotune: total layout=normal Kt=2560 Nt=3072 99403.89 us
+autotune: total layout=native Kt=2560 Nt=1536 108819.26 us
+autotune: total layout=native Kt=2560 Nt=3072 106481.83 us
+autotune: total layout=pn16 Kt=2560 Nt=1536 93453.25 us
+autotune: total layout=pn16 Kt=2560 Nt=3072 92966.32 us
+Tuning W8 done: 18.93s, best=92966.3us
+Tuning batch 1/4: M=1
+Tuning batch 2/4: M=2
+Tuning shapes 1/21: domain=15 W4 M=2 K=2560 N=10240 Ktile=1760
+Tuning W4: M=2 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=499.0us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=489.6us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=489.6us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=480.4us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.4s best=480.4us
+Tuning W4 done: 0.81s, best=480.4us
+Tuning shapes 2/21: domain=15 W4 M=2 K=2560 N=10240 Ktile=1792
+Tuning W4: M=2 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=537.5us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=509.5us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=509.5us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=499.1us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.4s best=496.3us
+Tuning W4 done: 0.81s, best=496.3us
+Tuning shapes 3/21: domain=15 W4 M=2 K=2560 N=10240 Ktile=1824
+Tuning W4: M=2 K=2560 N=10240 Ktile=1824, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=513.5us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=513.5us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=482.4us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=478.5us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=478.5us
+Tuning W4 done: 0.82s, best=478.5us
+Tuning shapes 4/21: domain=15 W4 M=2 K=2560 N=12288 Ktile=1568
+Tuning W4: M=2 K=2560 N=12288 Ktile=1568, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1568 limit=1568 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=627.5us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=578.0us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=578.0us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=578.0us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=578.0us
+Tuning W4 done: 1.03s, best=578.0us
+Tuning shapes 5/21: domain=15 W4 M=2 K=2560 N=12288 Ktile=1696
+Tuning W4: M=2 K=2560 N=12288 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=663.1us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=617.4us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=606.3us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=602.7us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=601.3us
+Tuning W4 done: 1.04s, best=601.3us
+Tuning shapes 6/21: domain=15 W4 M=2 K=2560 N=12288 Ktile=1728
+Tuning W4: M=2 K=2560 N=12288 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=630.9us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=613.3us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=601.9us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=589.7us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=589.7us
+Tuning W4 done: 1.03s, best=589.7us
+Tuning shapes 7/21: domain=15 W4 M=2 K=2560 N=12288 Ktile=1760
+Tuning W4: M=2 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=586.2us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.4s best=579.3us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=568.5us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=567.2us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=564.4us
+Tuning W4 done: 1.02s, best=564.4us
+Tuning shapes 8/21: domain=15 W4 M=2 K=2560 N=12288 Ktile=1792
+Tuning W4: M=2 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=649.4us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=612.5us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=601.8us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=598.0us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=580.8us
+Tuning W4 done: 1.03s, best=580.8us
+Tuning shapes 9/21: domain=15 W4 M=2 K=2560 N=18432 Ktile=1696
+Tuning W4: M=2 K=2560 N=18432 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=897.1us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=883.6us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=869.8us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=865.8us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=863.0us
+Tuning W4 done: 1.46s, best=863.0us
+Tuning shapes 10/21: domain=15 W4 M=2 K=2560 N=18432 Ktile=1760
+Tuning W4: M=2 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=885.4us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=877.4us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=862.8us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=862.8us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=855.8us
+Tuning W4 done: 1.48s, best=855.8us
+Tuning shapes 11/21: domain=15 W4 M=2 K=2560 N=18432 Ktile=1792
+Tuning W4: M=2 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=861.7us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.6s best=861.7us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=861.7us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=861.7us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=861.7us
+Tuning W4 done: 1.47s, best=861.7us
+Tuning shapes 12/21: domain=15 W4 M=2 K=4096 N=2560 Ktile=1792
+Tuning W4: M=2 K=4096 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=254.5us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=216.9us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=216.9us
+Tuning W4 done: 0.30s, best=216.9us
+Tuning shapes 13/21: domain=15 W4 M=2 K=4096 N=2560 Ktile=1824
+Tuning W4: M=2 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=220.7us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=220.7us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=220.7us
+Tuning W4 done: 0.30s, best=220.7us
+Tuning shapes 14/21: domain=15 W4 M=2 K=4096 N=2560 Ktile=1856
+Tuning W4: M=2 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=219.6us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=217.5us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=217.5us
+Tuning W4 done: 0.30s, best=217.5us
+Tuning shapes 15/21: domain=15 W4 M=2 K=4096 N=2560 Ktile=1888
+Tuning W4: M=2 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=258.9us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=222.6us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=222.6us
+Tuning W4 done: 0.30s, best=222.6us
+Tuning shapes 16/21: domain=15 W4 M=2 K=9216 N=2560 Ktile=1792
+Tuning W4: M=2 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=495.4us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=458.5us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=458.5us
+Tuning W4 done: 0.70s, best=458.5us
+Tuning shapes 17/21: domain=15 W4 M=2 K=9216 N=2560 Ktile=1856
+Tuning W4: M=2 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=486.1us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=457.2us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=457.2us
+Tuning W4 done: 0.69s, best=457.2us
+Tuning shapes 18/21: domain=15 W4 M=2 K=9216 N=2560 Ktile=1888
+Tuning W4: M=2 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=486.5us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=480.8us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=480.8us
+Tuning W4 done: 0.69s, best=480.8us
+Tuning shapes 19/21: domain=15 W4 M=2 K=9216 N=2560 Ktile=1920
+Tuning W4: M=2 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=487.6us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=464.4us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=464.4us
+Tuning W4 done: 0.69s, best=464.4us
+Tuning shapes 20/21: domain=15 W8 M=2 K=2560 N=64 Ktile=2560
+Tuning W8: M=2 K=2560 N=64 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m2-k2560-n64-kt2560.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2560 Nt=32
+autotune: total layout=normal Kt=2560 Nt=32 84.01 us
+autotune: total layout=native Kt=2560 Nt=32 73.41 us
+Tuning W8 done: 0.00s, best=73.4us
+Tuning shapes 21/21: domain=15 W8 M=2 K=9216 N=2560 Ktile=3072
+Tuning W8: M=2 K=9216 N=2560 Ktile=3072, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m2-k9216-n2560-kt3072.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=3072 Nt=864
+autotune: total layout=normal Kt=3072 Nt=448 941.20 us
+autotune: total layout=normal Kt=3072 Nt=864 918.44 us
+autotune: total layout=native Kt=3072 Nt=448 909.60 us
+autotune: total layout=native Kt=3072 Nt=864 914.46 us
+Tuning W8 done: 0.19s, best=909.6us
+Tuning shapes 1/21: domain=14 W4 M=2 K=2560 N=10240 Ktile=1728
+Tuning W4: M=2 K=2560 N=10240 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=498.4us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=498.4us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=498.4us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=498.4us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=498.4us
+Tuning W4 done: 0.81s, best=498.4us
+Tuning shapes 2/21: domain=14 W4 M=2 K=2560 N=10240 Ktile=1760
+Tuning W4: M=2 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=527.1us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=527.1us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=524.8us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=521.2us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=518.3us
+Tuning W4 done: 0.81s, best=518.3us
+Tuning shapes 3/21: domain=14 W4 M=2 K=2560 N=10240 Ktile=1792
+Tuning W4: M=2 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=503.2us
+W4 M=2 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=503.2us
+W4 M=2 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=503.2us
+W4 M=2 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=503.2us
+W4 M=2 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=503.2us
+Tuning W4 done: 0.81s, best=503.2us
+Tuning shapes 4/21: domain=14 W4 M=2 K=2560 N=12288 Ktile=1760
+Tuning W4: M=2 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=658.6us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=611.1us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=585.0us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=571.4us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=569.5us
+Tuning W4 done: 1.03s, best=569.5us
+Tuning shapes 5/21: domain=14 W4 M=2 K=2560 N=12288 Ktile=1792
+Tuning W4: M=2 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=643.1us
+W4 M=2 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=613.7us
+W4 M=2 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=602.8us
+W4 M=2 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.5s best=599.7us
+W4 M=2 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=595.8us
+Tuning W4 done: 1.03s, best=595.8us
+Tuning shapes 6/21: domain=14 W4 M=2 K=2560 N=18432 Ktile=1728
+Tuning W4: M=2 K=2560 N=18432 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=877.9us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=877.9us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=869.2us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=869.2us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=869.2us
+Tuning W4 done: 1.49s, best=869.2us
+Tuning shapes 7/21: domain=14 W4 M=2 K=2560 N=18432 Ktile=1760
+Tuning W4: M=2 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=919.3us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=878.4us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=866.2us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=866.2us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=866.2us
+Tuning W4 done: 1.49s, best=866.2us
+Tuning shapes 8/21: domain=14 W4 M=2 K=2560 N=18432 Ktile=1792
+Tuning W4: M=2 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=874.6us
+W4 M=2 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=874.6us
+W4 M=2 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=840.8us
+W4 M=2 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=840.8us
+W4 M=2 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=840.8us
+Tuning W4 done: 1.49s, best=840.8us
+Tuning shapes 9/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=1824
+Tuning W4: M=2 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=257.1us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=221.5us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=219.1us
+Tuning W4 done: 0.30s, best=219.1us
+Tuning shapes 10/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=1856
+Tuning W4: M=2 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=258.6us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=254.7us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=254.7us
+Tuning W4 done: 0.31s, best=254.7us
+Tuning shapes 11/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=1888
+Tuning W4: M=2 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=258.1us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=224.1us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=224.1us
+Tuning W4 done: 0.30s, best=224.1us
+Tuning shapes 12/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=1920
+Tuning W4: M=2 K=4096 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=259.5us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=213.6us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=213.6us
+Tuning W4 done: 0.30s, best=213.6us
+Tuning shapes 13/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=1952
+Tuning W4: M=2 K=4096 N=2560 Ktile=1952, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1952 limit=1952 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=257.6us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=214.4us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=214.4us
+Tuning W4 done: 0.30s, best=214.4us
+Tuning shapes 14/21: domain=14 W4 M=2 K=4096 N=2560 Ktile=2048
+Tuning W4: M=2 K=4096 N=2560 Ktile=2048, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=2048 limit=2048 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=226.1us
+W4 M=2 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=225.2us
+W4 M=2 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=225.2us
+Tuning W4 done: 0.29s, best=225.2us
+Tuning shapes 15/21: domain=14 W4 M=2 K=9216 N=2560 Ktile=1792
+Tuning W4: M=2 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=490.8us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=474.6us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=461.2us
+Tuning W4 done: 0.70s, best=461.2us
+Tuning shapes 16/21: domain=14 W4 M=2 K=9216 N=2560 Ktile=1824
+Tuning W4: M=2 K=9216 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=495.7us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=489.8us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=489.8us
+Tuning W4 done: 0.71s, best=489.8us
+Tuning shapes 17/21: domain=14 W4 M=2 K=9216 N=2560 Ktile=1856
+Tuning W4: M=2 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=485.3us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=477.5us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=477.5us
+Tuning W4 done: 0.69s, best=477.5us
+Tuning shapes 18/21: domain=14 W4 M=2 K=9216 N=2560 Ktile=1888
+Tuning W4: M=2 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=488.5us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=482.1us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=482.1us
+Tuning W4 done: 0.69s, best=482.1us
+Tuning shapes 19/21: domain=14 W4 M=2 K=9216 N=2560 Ktile=1920
+Tuning W4: M=2 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=2 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=2 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=483.6us
+W4 M=2 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=476.6us
+W4 M=2 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=476.6us
+Tuning W4 done: 0.69s, best=476.6us
+Tuning shapes 20/21: domain=14 W8 M=2 K=2560 N=64 Ktile=2560
+Tuning W8: M=2 K=2560 N=64 Ktile=2560, cache hit (73.4us)
+Tuning shapes 21/21: domain=14 W8 M=2 K=9216 N=2560 Ktile=3072
+Tuning W8: M=2 K=9216 N=2560 Ktile=3072, cache hit (909.6us)
+Tuning shapes 1/1: domain=13 W8 M=2 K=2560 N=248320 Ktile=2560
+Tuning W8: M=2 K=2560 N=248320 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m2-k2560-n248320-kt2560.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2560 Nt=3072
+autotune: total layout=normal Kt=2560 Nt=1536 20552.22 us
+autotune: total layout=normal Kt=2560 Nt=3072 20554.65 us
+autotune: total layout=native Kt=2560 Nt=1536 20589.36 us
+autotune: total layout=native Kt=2560 Nt=3072 20538.31 us
+Tuning W8 done: 5.02s, best=20538.3us
+Tuning batch 3/4: M=4
+Tuning shapes 1/21: domain=15 W4 M=4 K=2560 N=10240 Ktile=1760
+Tuning W4: M=4 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=577.9us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=553.0us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=553.0us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=553.0us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=550.1us
+Tuning W4 done: 0.83s, best=550.1us
+Tuning shapes 2/21: domain=15 W4 M=4 K=2560 N=10240 Ktile=1792
+Tuning W4: M=4 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=603.2us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=560.5us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=539.0us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=539.0us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=539.0us
+Tuning W4 done: 0.83s, best=539.0us
+Tuning shapes 3/21: domain=15 W4 M=4 K=2560 N=10240 Ktile=1824
+Tuning W4: M=4 K=2560 N=10240 Ktile=1824, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=532.6us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=532.6us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=532.6us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=524.6us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=524.6us
+Tuning W4 done: 0.83s, best=524.6us
+Tuning shapes 4/21: domain=15 W4 M=4 K=2560 N=12288 Ktile=1568
+Tuning W4: M=4 K=2560 N=12288 Ktile=1568, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1568 limit=1568 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=685.3us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=632.2us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=632.2us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=630.5us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=630.5us
+Tuning W4 done: 1.07s, best=630.5us
+Tuning shapes 5/21: domain=15 W4 M=4 K=2560 N=12288 Ktile=1696
+Tuning W4: M=4 K=2560 N=12288 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=686.8us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=653.2us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=646.3us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=646.3us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=616.3us
+Tuning W4 done: 1.06s, best=616.3us
+Tuning shapes 6/21: domain=15 W4 M=4 K=2560 N=12288 Ktile=1728
+Tuning W4: M=4 K=2560 N=12288 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=655.9us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=655.9us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=655.9us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=634.1us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=634.1us
+Tuning W4 done: 1.06s, best=634.1us
+Tuning shapes 7/21: domain=15 W4 M=4 K=2560 N=12288 Ktile=1760
+Tuning W4: M=4 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=671.9us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=632.0us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=632.0us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=632.0us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=626.7us
+Tuning W4 done: 1.06s, best=626.7us
+Tuning shapes 8/21: domain=15 W4 M=4 K=2560 N=12288 Ktile=1792
+Tuning W4: M=4 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=671.0us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=648.8us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=648.8us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=647.3us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=638.2us
+Tuning W4 done: 1.06s, best=638.2us
+Tuning shapes 9/21: domain=15 W4 M=4 K=2560 N=18432 Ktile=1696
+Tuning W4: M=4 K=2560 N=18432 Ktile=1696, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=944.1us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=920.0us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=909.9us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=903.8us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.9s best=903.8us
+Tuning W4 done: 1.53s, best=903.8us
+Tuning shapes 10/21: domain=15 W4 M=4 K=2560 N=18432 Ktile=1760
+Tuning W4: M=4 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=946.2us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=916.2us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=908.0us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=899.4us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=899.4us
+Tuning W4 done: 1.51s, best=899.4us
+Tuning shapes 11/21: domain=15 W4 M=4 K=2560 N=18432 Ktile=1792
+Tuning W4: M=4 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=921.5us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=921.5us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=908.9us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=902.7us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.9s best=900.7us
+Tuning W4 done: 1.53s, best=900.7us
+Tuning shapes 12/21: domain=15 W4 M=4 K=4096 N=2560 Ktile=1792
+Tuning W4: M=4 K=4096 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=284.8us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=247.4us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=247.4us
+Tuning W4 done: 0.31s, best=247.4us
+Tuning shapes 13/21: domain=15 W4 M=4 K=4096 N=2560 Ktile=1824
+Tuning W4: M=4 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=277.9us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=239.8us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=239.8us
+Tuning W4 done: 0.31s, best=239.8us
+Tuning shapes 14/21: domain=15 W4 M=4 K=4096 N=2560 Ktile=1856
+Tuning W4: M=4 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=244.3us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=244.3us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=244.3us
+Tuning W4 done: 0.31s, best=244.3us
+Tuning shapes 15/21: domain=15 W4 M=4 K=4096 N=2560 Ktile=1888
+Tuning W4: M=4 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=270.8us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=247.2us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=247.2us
+Tuning W4 done: 0.31s, best=247.2us
+Tuning shapes 16/21: domain=15 W4 M=4 K=9216 N=2560 Ktile=1792
+Tuning W4: M=4 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=545.8us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=537.1us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=537.1us
+Tuning W4 done: 0.72s, best=537.1us
+Tuning shapes 17/21: domain=15 W4 M=4 K=9216 N=2560 Ktile=1856
+Tuning W4: M=4 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=510.6us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=503.5us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=500.2us
+Tuning W4 done: 0.69s, best=500.2us
+Tuning shapes 18/21: domain=15 W4 M=4 K=9216 N=2560 Ktile=1888
+Tuning W4: M=4 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=540.0us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=534.2us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=530.1us
+Tuning W4 done: 0.71s, best=530.1us
+Tuning shapes 19/21: domain=15 W4 M=4 K=9216 N=2560 Ktile=1920
+Tuning W4: M=4 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=536.4us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=501.1us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=499.8us
+Tuning W4 done: 0.70s, best=499.8us
+Tuning shapes 20/21: domain=15 W8 M=4 K=2560 N=64 Ktile=2560
+Tuning W8: M=4 K=2560 N=64 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m4-k2560-n64-kt2560.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2560 Nt=32
+autotune: total layout=normal Kt=2560 Nt=32 47.84 us
+autotune: total layout=native Kt=2560 Nt=32 47.35 us
+Tuning W8 done: 0.00s, best=47.4us
+Tuning shapes 21/21: domain=15 W8 M=4 K=9216 N=2560 Ktile=3072
+Tuning W8: M=4 K=9216 N=2560 Ktile=3072, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m4-k9216-n2560-kt3072.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=3072 Nt=864
+autotune: total layout=normal Kt=3072 Nt=448 912.03 us
+autotune: total layout=normal Kt=3072 Nt=864 859.33 us
+autotune: total layout=native Kt=3072 Nt=448 910.57 us
+autotune: total layout=native Kt=3072 Nt=864 857.38 us
+Tuning W8 done: 0.17s, best=857.4us
+Tuning shapes 1/21: domain=14 W4 M=4 K=2560 N=10240 Ktile=1728
+Tuning W4: M=4 K=2560 N=10240 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=557.9us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=538.2us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=538.2us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=538.2us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=538.2us
+Tuning W4 done: 0.83s, best=538.2us
+Tuning shapes 2/21: domain=14 W4 M=4 K=2560 N=10240 Ktile=1760
+Tuning W4: M=4 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=567.3us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=553.0us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=540.7us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=522.2us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=522.2us
+Tuning W4 done: 0.83s, best=522.2us
+Tuning shapes 3/21: domain=14 W4 M=4 K=2560 N=10240 Ktile=1792
+Tuning W4: M=4 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=10240 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=10240 [####................] 5/24 (20%) elapsed=0.3s best=529.2us
+W4 M=4 K=2560 N=10240 [########............] 10/24 (41%) elapsed=0.4s best=529.2us
+W4 M=4 K=2560 N=10240 [############........] 15/24 (62%) elapsed=0.4s best=529.2us
+W4 M=4 K=2560 N=10240 [################....] 20/24 (83%) elapsed=0.4s best=529.2us
+W4 M=4 K=2560 N=10240 [####################] 24/24 (100%) elapsed=0.5s best=518.5us
+Tuning W4 done: 0.83s, best=518.5us
+Tuning shapes 4/21: domain=14 W4 M=4 K=2560 N=12288 Ktile=1760
+Tuning W4: M=4 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=639.4us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=639.4us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=618.8us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=618.8us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=617.4us
+Tuning W4 done: 1.06s, best=617.4us
+Tuning shapes 5/21: domain=14 W4 M=4 K=2560 N=12288 Ktile=1792
+Tuning W4: M=4 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=12288 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=12288 [####................] 5/24 (20%) elapsed=0.4s best=626.8us
+W4 M=4 K=2560 N=12288 [########............] 10/24 (41%) elapsed=0.5s best=626.8us
+W4 M=4 K=2560 N=12288 [############........] 15/24 (62%) elapsed=0.5s best=617.8us
+W4 M=4 K=2560 N=12288 [################....] 20/24 (83%) elapsed=0.6s best=617.8us
+W4 M=4 K=2560 N=12288 [####################] 24/24 (100%) elapsed=0.6s best=617.8us
+Tuning W4 done: 1.05s, best=617.8us
+Tuning shapes 6/21: domain=14 W4 M=4 K=2560 N=18432 Ktile=1728
+Tuning W4: M=4 K=2560 N=18432 Ktile=1728, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=952.6us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=916.5us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=911.2us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=905.9us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=904.7us
+Tuning W4 done: 1.51s, best=904.7us
+Tuning shapes 7/21: domain=14 W4 M=4 K=2560 N=18432 Ktile=1760
+Tuning W4: M=4 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=948.4us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=921.6us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=910.3us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=908.6us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=900.1us
+Tuning W4 done: 1.50s, best=900.1us
+Tuning shapes 8/21: domain=14 W4 M=4 K=2560 N=18432 Ktile=1792
+Tuning W4: M=4 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 24 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=2560 N=18432 [....................] 0/24 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=2560 N=18432 [####................] 5/24 (20%) elapsed=0.6s best=915.5us
+W4 M=4 K=2560 N=18432 [########............] 10/24 (41%) elapsed=0.7s best=915.5us
+W4 M=4 K=2560 N=18432 [############........] 15/24 (62%) elapsed=0.7s best=914.9us
+W4 M=4 K=2560 N=18432 [################....] 20/24 (83%) elapsed=0.8s best=903.2us
+W4 M=4 K=2560 N=18432 [####################] 24/24 (100%) elapsed=0.8s best=899.2us
+Tuning W4 done: 1.50s, best=899.2us
+Tuning shapes 9/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=1824
+Tuning W4: M=4 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=243.4us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=240.2us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=240.2us
+Tuning W4 done: 0.31s, best=240.2us
+Tuning shapes 10/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=1856
+Tuning W4: M=4 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=287.2us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=242.0us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=242.0us
+Tuning W4 done: 0.31s, best=242.0us
+Tuning shapes 11/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=1888
+Tuning W4: M=4 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=246.7us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=246.7us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=246.7us
+Tuning W4 done: 0.31s, best=246.7us
+Tuning shapes 12/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=1920
+Tuning W4: M=4 K=4096 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=285.0us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=240.9us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=240.9us
+Tuning W4 done: 0.31s, best=240.9us
+Tuning shapes 13/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=1952
+Tuning W4: M=4 K=4096 N=2560 Ktile=1952, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1952 limit=1952 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=273.4us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.2s best=273.4us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=273.4us
+Tuning W4 done: 0.31s, best=273.4us
+Tuning shapes 14/21: domain=14 W4 M=4 K=4096 N=2560 Ktile=2048
+Tuning W4: M=4 K=4096 N=2560 Ktile=2048, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=2048 limit=2048 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=4096 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=4096 N=2560 [########............] 5/12 (41%) elapsed=0.1s best=275.6us
+W4 M=4 K=4096 N=2560 [################....] 10/12 (83%) elapsed=0.1s best=231.7us
+W4 M=4 K=4096 N=2560 [####################] 12/12 (100%) elapsed=0.2s best=231.7us
+Tuning W4 done: 0.30s, best=231.7us
+Tuning shapes 15/21: domain=14 W4 M=4 K=9216 N=2560 Ktile=1792
+Tuning W4: M=4 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=546.4us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=539.1us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=530.7us
+Tuning W4 done: 0.72s, best=530.7us
+Tuning shapes 16/21: domain=14 W4 M=4 K=9216 N=2560 Ktile=1824
+Tuning W4: M=4 K=9216 N=2560 Ktile=1824, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=553.0us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=543.2us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=537.5us
+Tuning W4 done: 0.72s, best=537.5us
+Tuning shapes 17/21: domain=14 W4 M=4 K=9216 N=2560 Ktile=1856
+Tuning W4: M=4 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=538.4us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=509.0us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=509.0us
+Tuning W4 done: 0.70s, best=509.0us
+Tuning shapes 18/21: domain=14 W4 M=4 K=9216 N=2560 Ktile=1888
+Tuning W4: M=4 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=538.8us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.3s best=502.9us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=502.9us
+Tuning W4 done: 0.70s, best=502.9us
+Tuning shapes 19/21: domain=14 W4 M=4 K=9216 N=2560 Ktile=1920
+Tuning W4: M=4 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 12 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=small-batch teams/serial/pipeline/chain
+W4 M=4 K=9216 N=2560 [....................] 0/12 (0%) elapsed=0.0s best=0.0us
+W4 M=4 K=9216 N=2560 [########............] 5/12 (41%) elapsed=0.3s best=537.7us
+W4 M=4 K=9216 N=2560 [################....] 10/12 (83%) elapsed=0.4s best=530.7us
+W4 M=4 K=9216 N=2560 [####################] 12/12 (100%) elapsed=0.4s best=521.7us
+Tuning W4 done: 0.70s, best=521.7us
+Tuning shapes 20/21: domain=14 W8 M=4 K=2560 N=64 Ktile=2560
+Tuning W8: M=4 K=2560 N=64 Ktile=2560, cache hit (47.4us)
+Tuning shapes 21/21: domain=14 W8 M=4 K=9216 N=2560 Ktile=3072
+Tuning W8: M=4 K=9216 N=2560 Ktile=3072, cache hit (857.4us)
+Tuning shapes 1/1: domain=13 W8 M=4 K=2560 N=248320 Ktile=2560
+Tuning W8: M=4 K=2560 N=248320 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m4-k2560-n248320-kt2560.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2560 Nt=3072
+autotune: total layout=normal Kt=2560 Nt=1536 21278.53 us
+autotune: total layout=normal Kt=2560 Nt=3072 21199.58 us
+autotune: total layout=native Kt=2560 Nt=1536 21241.29 us
+autotune: total layout=native Kt=2560 Nt=3072 21358.65 us
+Tuning W8 done: 5.04s, best=21199.6us
+Tuning batch 4/4: M=128
+Tuning shapes 1/21: domain=15 W4 M=128 K=2560 N=10240 Ktile=1760
+Tuning W4: M=128 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4056.9us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.0s best=3289.4us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.4s best=3083.0us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=1.8s best=3083.0us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.1s best=3083.0us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.3s best=3063.4us
+Tuning W4 done: 2.75s, best=3063.4us
+Tuning shapes 2/21: domain=15 W4 M=128 K=2560 N=10240 Ktile=1792
+Tuning W4: M=128 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4039.3us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.0s best=3308.2us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.4s best=3092.4us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=1.8s best=3092.4us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.1s best=3092.4us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.3s best=3092.4us
+Tuning W4 done: 2.75s, best=3092.4us
+Tuning shapes 3/21: domain=15 W4 M=128 K=2560 N=10240 Ktile=1824
+Tuning W4: M=128 K=2560 N=10240 Ktile=1824, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4046.1us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.0s best=3274.5us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.4s best=3158.3us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=1.8s best=3158.3us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.1s best=3102.6us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.3s best=3102.6us
+Tuning W4 done: 2.74s, best=3102.6us
+Tuning shapes 4/21: domain=15 W4 M=128 K=2560 N=12288 Ktile=1568
+Tuning W4: M=128 K=2560 N=12288 Ktile=1568, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1568 limit=1568 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=4812.0us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=3896.7us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.7s best=3707.6us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.1s best=3707.6us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.5s best=3707.6us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=2.7s best=3621.0us
+Tuning W4 done: 3.30s, best=3621.0us
+Tuning shapes 5/21: domain=15 W4 M=128 K=2560 N=12288 Ktile=1696
+Tuning W4: M=128 K=2560 N=12288 Ktile=1696, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5363.8us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=4736.1us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.8s best=4508.8us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4508.8us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.7s best=4457.3us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=3.0s best=4457.3us
+Tuning W4 done: 3.56s, best=4457.3us
+Tuning shapes 6/21: domain=15 W4 M=128 K=2560 N=12288 Ktile=1728
+Tuning W4: M=128 K=2560 N=12288 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5330.0us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=4715.4us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.8s best=4398.1us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4398.1us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.7s best=4398.1us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=3.0s best=4398.1us
+Tuning W4 done: 3.55s, best=4398.1us
+Tuning shapes 7/21: domain=15 W4 M=128 K=2560 N=12288 Ktile=1760
+Tuning W4: M=128 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5339.2us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=4868.2us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.8s best=4428.1us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4428.1us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.7s best=4428.1us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=3.0s best=4428.1us
+Tuning W4 done: 3.54s, best=4428.1us
+Tuning shapes 8/21: domain=15 W4 M=128 K=2560 N=12288 Ktile=1792
+Tuning W4: M=128 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5379.8us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=4747.5us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.8s best=4460.3us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4460.3us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.7s best=4460.3us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=2.9s best=4460.3us
+Tuning W4 done: 3.50s, best=4460.3us
+Tuning shapes 9/21: domain=15 W4 M=128 K=2560 N=18432 Ktile=1696
+Tuning W4: M=128 K=2560 N=18432 Ktile=1696, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7952.0us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6786.0us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6538.0us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6538.0us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6453.2us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6453.2us
+Tuning W4 done: 5.15s, best=6453.2us
+Tuning shapes 10/21: domain=15 W4 M=128 K=2560 N=18432 Ktile=1760
+Tuning W4: M=128 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7941.5us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6845.2us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6527.1us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6527.1us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6527.1us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6527.1us
+Tuning W4 done: 5.13s, best=6527.1us
+Tuning shapes 11/21: domain=15 W4 M=128 K=2560 N=18432 Ktile=1792
+Tuning W4: M=128 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7961.5us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6993.0us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6530.2us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6530.2us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6530.2us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6530.2us
+Tuning W4 done: 5.18s, best=6530.2us
+Tuning shapes 12/21: domain=15 W4 M=128 K=4096 N=2560 Ktile=1792
+Tuning W4: M=128 K=4096 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1628.0us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1536.8us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1420.4us
+Tuning W4 done: 0.76s, best=1420.4us
+Tuning shapes 13/21: domain=15 W4 M=128 K=4096 N=2560 Ktile=1824
+Tuning W4: M=128 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1627.7us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1503.5us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1451.1us
+Tuning W4 done: 0.76s, best=1451.1us
+Tuning shapes 14/21: domain=15 W4 M=128 K=4096 N=2560 Ktile=1856
+Tuning W4: M=128 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1614.1us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1486.5us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1444.5us
+Tuning W4 done: 0.76s, best=1444.5us
+Tuning shapes 15/21: domain=15 W4 M=128 K=4096 N=2560 Ktile=1888
+Tuning W4: M=128 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1613.9us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1542.5us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1445.1us
+Tuning W4 done: 0.76s, best=1445.1us
+Tuning shapes 16/21: domain=15 W4 M=128 K=9216 N=2560 Ktile=1792
+Tuning W4: M=128 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2828.8us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2675.1us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2625.7us
+Tuning W4 done: 1.49s, best=2625.7us
+Tuning shapes 17/21: domain=15 W4 M=128 K=9216 N=2560 Ktile=1856
+Tuning W4: M=128 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2782.9us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2589.4us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=0.9s best=2442.6us
+Tuning W4 done: 1.47s, best=2442.6us
+Tuning shapes 18/21: domain=15 W4 M=128 K=9216 N=2560 Ktile=1888
+Tuning W4: M=128 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2736.2us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2619.0us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=0.9s best=2391.9us
+Tuning W4 done: 1.47s, best=2391.9us
+Tuning shapes 19/21: domain=15 W4 M=128 K=9216 N=2560 Ktile=1920
+Tuning W4: M=128 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2710.5us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2586.2us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=0.9s best=2477.7us
+Tuning W4 done: 1.46s, best=2477.7us
+Tuning shapes 20/21: domain=15 W8 M=128 K=2560 N=64 Ktile=2560
+Tuning shapes 21/21: domain=15 W8 M=128 K=9216 N=2560 Ktile=3072
+Tuning shapes 1/21: domain=14 W4 M=128 K=2560 N=10240 Ktile=1728
+Tuning W4: M=128 K=2560 N=10240 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4633.5us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.1s best=3744.0us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.5s best=3504.0us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=1.9s best=3504.0us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.3s best=3504.0us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.5s best=3504.0us
+Tuning W4 done: 2.95s, best=3504.0us
+Tuning shapes 2/21: domain=14 W4 M=128 K=2560 N=10240 Ktile=1760
+Tuning W4: M=128 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4676.6us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.1s best=3998.4us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.5s best=3680.9us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.0s best=3680.9us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.3s best=3624.1us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.5s best=3624.1us
+Tuning W4 done: 2.97s, best=3624.1us
+Tuning shapes 3/21: domain=14 W4 M=128 K=2560 N=10240 Ktile=1792
+Tuning W4: M=128 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.7s best=4544.4us
+W4 M=128 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.1s best=3834.3us
+W4 M=128 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=1.5s best=3711.5us
+W4 M=128 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=1.9s best=3711.5us
+W4 M=128 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=2.3s best=3550.8us
+W4 M=128 K=2560 N=10240 [####################] 28/28 (100%) elapsed=2.5s best=3550.8us
+Tuning W4 done: 2.92s, best=3550.8us
+Tuning shapes 4/21: domain=14 W4 M=128 K=2560 N=12288 Ktile=1760
+Tuning W4: M=128 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5618.7us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.4s best=4782.1us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.9s best=4782.1us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4782.1us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.8s best=4694.0us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=3.0s best=4694.0us
+Tuning W4 done: 3.61s, best=4694.0us
+Tuning shapes 5/21: domain=14 W4 M=128 K=2560 N=12288 Ktile=1792
+Tuning W4: M=128 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=0.9s best=5462.4us
+W4 M=128 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.3s best=4758.2us
+W4 M=128 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=1.8s best=4495.9us
+W4 M=128 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=2.3s best=4495.9us
+W4 M=128 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=2.7s best=4495.9us
+W4 M=128 K=2560 N=12288 [####################] 28/28 (100%) elapsed=2.9s best=4495.9us
+Tuning W4 done: 3.52s, best=4495.9us
+Tuning shapes 6/21: domain=14 W4 M=128 K=2560 N=18432 Ktile=1728
+Tuning W4: M=128 K=2560 N=18432 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7784.3us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6661.0us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6392.7us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6392.7us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6392.7us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6392.7us
+Tuning W4 done: 5.13s, best=6392.7us
+Tuning shapes 7/21: domain=14 W4 M=128 K=2560 N=18432 Ktile=1760
+Tuning W4: M=128 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7843.9us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6802.7us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6482.6us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6482.6us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6482.6us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6425.8us
+Tuning W4 done: 5.14s, best=6425.8us
+Tuning shapes 8/21: domain=14 W4 M=128 K=2560 N=18432 Ktile=1792
+Tuning W4: M=128 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.3s best=7708.6us
+W4 M=128 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.0s best=6675.1us
+W4 M=128 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=2.7s best=6429.4us
+W4 M=128 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=3.4s best=6429.4us
+W4 M=128 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=4.0s best=6429.4us
+W4 M=128 K=2560 N=18432 [####################] 28/28 (100%) elapsed=4.4s best=6429.4us
+Tuning W4 done: 5.15s, best=6429.4us
+Tuning shapes 9/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=1824
+Tuning W4: M=128 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1385.8us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1279.8us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1226.0us
+Tuning W4 done: 0.73s, best=1226.0us
+Tuning shapes 10/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=1856
+Tuning W4: M=128 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1387.3us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1258.7us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1238.6us
+Tuning W4 done: 0.74s, best=1238.6us
+Tuning shapes 11/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=1888
+Tuning W4: M=128 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1488.2us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1415.1us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1339.6us
+Tuning W4 done: 0.74s, best=1339.6us
+Tuning shapes 12/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=1920
+Tuning W4: M=128 K=4096 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1410.0us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1299.3us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1235.6us
+Tuning W4 done: 0.74s, best=1235.6us
+Tuning shapes 13/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=1952
+Tuning W4: M=128 K=4096 N=2560 Ktile=1952, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1952 limit=1952 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1367.7us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1348.5us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1289.2us
+Tuning W4 done: 0.74s, best=1289.2us
+Tuning shapes 14/21: domain=14 W4 M=128 K=4096 N=2560 Ktile=2048
+Tuning W4: M=128 K=4096 N=2560 Ktile=2048, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=2048 limit=2048 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.2s best=1244.8us
+W4 M=128 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.4s best=1178.8us
+W4 M=128 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.5s best=1103.8us
+Tuning W4 done: 0.69s, best=1103.8us
+Tuning shapes 15/21: domain=14 W4 M=128 K=9216 N=2560 Ktile=1792
+Tuning W4: M=128 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=3093.2us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2853.4us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2694.2us
+Tuning W4 done: 1.53s, best=2694.2us
+Tuning shapes 16/21: domain=14 W4 M=128 K=9216 N=2560 Ktile=1824
+Tuning W4: M=128 K=9216 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2989.3us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2896.8us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2687.1us
+Tuning W4 done: 1.53s, best=2687.1us
+Tuning shapes 17/21: domain=14 W4 M=128 K=9216 N=2560 Ktile=1856
+Tuning W4: M=128 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2874.4us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2721.3us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2541.8us
+Tuning W4 done: 1.51s, best=2541.8us
+Tuning shapes 18/21: domain=14 W4 M=128 K=9216 N=2560 Ktile=1888
+Tuning W4: M=128 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2864.3us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2669.3us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2467.8us
+Tuning W4 done: 1.49s, best=2467.8us
+Tuning shapes 19/21: domain=14 W4 M=128 K=9216 N=2560 Ktile=1920
+Tuning W4: M=128 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=128 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=128 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.5s best=2892.9us
+W4 M=128 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=0.8s best=2738.4us
+W4 M=128 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.0s best=2570.5us
+Tuning W4 done: 1.50s, best=2570.5us
+Tuning shapes 20/21: domain=14 W8 M=128 K=2560 N=64 Ktile=2560
+Tuning shapes 21/21: domain=14 W8 M=128 K=9216 N=2560 Ktile=3072
+Tuning shapes 1/1: domain=13 W8 M=128 K=2560 N=248320 Ktile=2560
+Tuning complete: 339.4s; cache hits=14, searched=172
+{
+  "mode": "text",
+  "batches": [
+    1,
+    2,
+    4,
+    128
+  ],
+  "stats": {
+    "domains": [
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 66,
+        "loaded_w8": 15,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 978164992,
+        "workspace_payload_bytes": 274615384,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 1233084416,
+          "peak_bytes": 1233084416,
+          "creates": 591,
+          "destroys": 210
+        },
+        "tuning_material_bytes": 837888,
+        "workspace_count": 42,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 3670016,
+        "tune_cache_hits": 0,
+        "tune_cache_misses": 90,
+        "npu_core_mask": 7,
+        "tune_calls": 90,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 57,
+        "weight_profile_creations": 66,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": {
+          "query_heads": 16,
+          "kv_heads": 4,
+          "head_dim": 256,
+          "softmax_scale": 0.0625,
+          "core_mask": 7
+        },
+        "weight_geometries": 21,
+        "iommu_domain_id": 15
+      },
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 59,
+        "loaded_w8": 12,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 852755200,
+        "workspace_payload_bytes": 229745296,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 1095118848,
+          "peak_bytes": 1095118848,
+          "creates": 612,
+          "destroys": 206
+        },
+        "tuning_material_bytes": 672000,
+        "workspace_count": 42,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 3670016,
+        "tune_cache_hits": 14,
+        "tune_cache_misses": 76,
+        "npu_core_mask": 7,
+        "tune_calls": 76,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 57,
+        "weight_profile_creations": 59,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": {
+          "query_heads": 16,
+          "kv_heads": 4,
+          "head_dim": 256,
+          "softmax_scale": 0.0625,
+          "core_mask": 7
+        },
+        "weight_geometries": 21,
+        "iommu_domain_id": 14
+      },
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 0,
+        "loaded_w8": 1,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 636692480,
+        "workspace_payload_bytes": 128609676,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 764321792,
+          "peak_bytes": 764321792,
+          "creates": 17,
+          "destroys": 8
+        },
+        "tuning_material_bytes": 993280,
+        "workspace_count": 2,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 0,
+        "tune_cache_hits": 0,
+        "tune_cache_misses": 6,
+        "npu_core_mask": 7,
+        "tune_calls": 6,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 0,
+        "weight_profile_creations": 0,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": null,
+        "weight_geometries": 1,
+        "iommu_domain_id": 13
+      }
+    ],
+    "compress_w8a8": false,
+    "weight_payload_bytes_estimated": false,
+    "rss_kib": 3398276,
+    "peak_rss_kib": 5788160,
+    "loaded_w4": 125,
+    "loaded_w8": 28,
+    "weight_payload_bytes": 2467612672,
+    "workspace_payload_bytes": 632970356,
+    "tuning_material_bytes": 2503168,
+    "workspace_count": 86,
+    "linear_padding_bytes": 0,
+    "tune_cache_hits": 14,
+    "tune_cache_misses": 172,
+    "tune_calls": 172,
+    "strategy_fallbacks": 0,
+    "strategy_fallback_calls": 0,
+    "weight_reload_calls": 114,
+    "weight_profile_creations": 125,
+    "attention_cpu_staging_bytes": 7340032,
+    "position": 0,
+    "layers": 32,
+    "architecture": "qwen3_5",
+    "routed_experts": null,
+    "experts_per_token": null,
+    "expert_min_weight": 0.0,
+    "expert_pruning_renormalize": false,
+    "expert_storage": null,
+    "prefill_logical_chunk": 128,
+    "expert_cache_policy": null,
+    "expert_paging": null,
+    "expert_layers": [],
+    "model_load_ms": 166846.237861,
+    "decoder_ms": 0.0,
+    "head_ms": 0.0,
+    "gdn_state_bytes": 50331648,
+    "gdn_convolution_bytes": 2359296,
+    "gdn_update_log_bytes": 11059200,
+    "gdn_verification_state_bytes": 0,
+    "cpu_scratch_bytes": 43286528,
+    "attention_cache_payload_bytes": 142606336,
+    "mapped_weight_bytes": 4644825424,
+    "attention_backend": "native-npu-gqa-stable-softmax",
+    "kv_dtype": "float16",
+    "lm_head_weight_bits": 8,
+    "lm_head_backend": "open-rknpu2-w8a8",
+    "multimodal_enabled": true,
+    "vision_loaded": false,
+    "next_rope_position": 0,
+    "vision_encoder_calls": 0,
+    "vision_cache_hits": 0,
+    "vision_dtype": "fp16",
+    "vision_encoder_ms": 0.0,
+    "vision_feature_cache_bytes": 0,
+    "trace_directory": null,
+    "attention_tile": 512,
+    "tuning_enabled": true,
+    "tuning_search_enabled": true,
+    "tune_cache": "/home/firefly/.cache/open_rknpu2_lm_infer",
+    "activation_quantization": "full-K maxabs/127, round-away, clamp[-127,127]",
+    "prefill_workspace_cached_domains": [],
+    "prefill_ubatches": 1,
+    "dual_prefill_groups": 0,
+    "stage_timing_scope": "sum of per-ubatch elapsed stages; concurrent lanes overlap",
+    "prefix_truncate": "resident recurrent checkpoints",
+    "prefix_checkpoint_limit": 32,
+    "checkpoint_min_step": 8192,
+    "prefix_checkpoint_positions": [],
+    "prefix_checkpoint_count": 0,
+    "prefix_checkpoint_bytes": 0,
+    "prefix_checkpoint_saves": 0,
+    "prefix_checkpoint_hits": 0,
+    "prefix_checkpoint_save_ms": 0.0,
+    "mtp_checkpoint_available": true,
+    "speculation_enabled": false,
+    "mtp_draft_tokens": 0,
+    "spec_draft_n_max": 0,
+    "spec_type": "none",
+    "spec_draft_model": null,
+    "dflash": null,
+    "spec_draft_p_min": 0.0,
+    "spec_draft_keep_low_confidence": false,
+    "spec_draft_sampling": "greedy",
+    "spec_draft_confidence_top_k": 10,
+    "mtp_decoder_ms": 0.0,
+    "linear_ms": 0.0,
+    "gdn_ms": 0.0,
+    "attention_ms": 0.0,
+    "cpu_ms": 0.0,
+    "gdn_split_ms": 0.0,
+    "gdn_output_copy_ms": 0.0,
+    "attention_verify_calls": 0,
+    "attention_verify_rows": 0,
+    "gdn_backend": "npu-tf32-prefill/cpu-fp32-decode",
+    "gdn_cpu_max_rows": 12,
+    "gdn_cpu_calls": 0,
+    "gdn_cpu_tokens": 0,
+    "gdn_layer_prepare_ms": 0.0,
+    "gdn_buffers_ms": 0.0,
+    "gdn_gates_ms": 0.0,
+    "gdn_output_norm_ms": 0.0,
+    "gdn_npu_precision": "tf32",
+    "gdn_npu_calls": 0,
+    "gdn_npu_tokens": 0,
+    "gdn_npu_workspace_creations": 1,
+    "gdn_npu_ms": 0.0,
+    "gdn_npu_hardware_ms": 0.0,
+    "gdn_npu_prepare_ms": 0.0,
+    "gdn_npu_coefficients_ms": 0.0,
+    "gdn_npu_solve_ms": 0.0,
+    "gdn_npu_collect_ms": 0.0,
+    "gdn_npu_chunks": [
+      {
+        "rows": 128,
+        "chunk": 64
+      }
+    ],
+    "gdn_npu_workspace_rows": [
+      128
+    ]
+  },
+  "elapsed_seconds": 339.436358628
+}

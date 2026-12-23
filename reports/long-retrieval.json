@@ -1,0 +1,162 @@
+{
+  "128": {
+    "valid_json": 4,
+    "exact": 4,
+    "correct_fields": 12,
+    "fenced_exact": 2,
+    "cases": [
+      {
+        "case": "retrieval-0",
+        "record_start": 152,
+        "target": {
+          "城市": "天津",
+          "类别": "散热",
+          "优先级": "低"
+        },
+        "output": "{\"城市\": \"天津\", \"类别\": \"散热\", \"优先级\": \"低\"}",
+        "correct": true,
+        "output_tokens": 19
+      },
+      {
+        "case": "retrieval-1",
+        "record_start": 710,
+        "target": {
+          "城市": "重庆",
+          "类别": "供电",
+          "优先级": "中"
+        },
+        "output": "```json\n{\n  \"城市\": \"重庆\",\n  \"类别\": \"供电\",\n  \"优先级\": \"中\"\n}\n```",
+        "correct": false,
+        "output_tokens": 33
+      },
+      {
+        "case": "retrieval-2",
+        "record_start": 1492,
+        "target": {
+          "城市": "青岛",
+          "类别": "显示",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"青岛\", \"类别\": \"显示\", \"优先级\": \"高\"}",
+        "correct": true,
+        "output_tokens": 19
+      },
+      {
+        "case": "retrieval-3",
+        "record_start": 2199,
+        "target": {
+          "城市": "武汉",
+          "类别": "打印",
+          "优先级": "低"
+        },
+        "output": "```json\n{\n  \"城市\": \"武汉\",\n  \"类别\": \"打印\",\n  \"优先级\": \"低\"\n}\n```",
+        "correct": false,
+        "output_tokens": 33
+      },
+      {
+        "case": "retrieval-4",
+        "record_start": 3017,
+        "target": {
+          "城市": "南京",
+          "类别": "存储",
+          "优先级": "中"
+        },
+        "output": "{\"城市\": \"南京\", \"类别\": \"存储\", \"优先级\": \"中\"}",
+        "correct": true,
+        "output_tokens": 19
+      },
+      {
+        "case": "retrieval-5",
+        "record_start": 3575,
+        "target": {
+          "城市": "合肥",
+          "类别": "断网",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"合肥\", \"类别\": \"断网\", \"优先级\": \"高\"}",
+        "correct": true,
+        "output_tokens": 20
+      }
+    ]
+  },
+  "256": {
+    "valid_json": 3,
+    "exact": 3,
+    "correct_fields": 9,
+    "fenced_exact": 3,
+    "cases": [
+      {
+        "case": "retrieval-0",
+        "record_start": 152,
+        "target": {
+          "城市": "天津",
+          "类别": "散热",
+          "优先级": "低"
+        },
+        "output": "```json\n{\n  \"城市\": \"天津\",\n  \"类别\": \"散热\",\n  \"优先级\": \"低\"\n}\n```",
+        "correct": false,
+        "output_tokens": 33
+      },
+      {
+        "case": "retrieval-1",
+        "record_start": 710,
+        "target": {
+          "城市": "重庆",
+          "类别": "供电",
+          "优先级": "中"
+        },
+        "output": "{\"城市\": \"重庆\", \"类别\": \"供电\", \"优先级\": \"中\"}",
+        "correct": true,
+        "output_tokens": 19
+      },
+      {
+        "case": "retrieval-2",
+        "record_start": 1492,
+        "target": {
+          "城市": "青岛",
+          "类别": "显示",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"青岛\", \"类别\": \"显示\", \"优先级\": \"高\"}",
+        "correct": true,
+        "output_tokens": 19
+      },
+      {
+        "case": "retrieval-3",
+        "record_start": 2199,
+        "target": {
+          "城市": "武汉",
+          "类别": "打印",
+          "优先级": "低"
+        },
+        "output": "```json\n{\n  \"城市\": \"武汉\",\n  \"类别\": \"打印\",\n  \"优先级\": \"低\"\n}\n```",
+        "correct": false,
+        "output_tokens": 33
+      },
+      {
+        "case": "retrieval-4",
+        "record_start": 3017,
+        "target": {
+          "城市": "南京",
+          "类别": "存储",
+          "优先级": "中"
+        },
+        "output": "```json\n{\n  \"城市\": \"南京\",\n  \"类别\": \"存储\",\n  \"优先级\": \"中\"\n}\n```",
+        "correct": false,
+        "output_tokens": 33
+      },
+      {
+        "case": "retrieval-5",
+        "record_start": 3575,
+        "target": {
+          "城市": "合肥",
+          "类别": "断网",
+          "优先级": "高"
+        },
+        "output": "{\"城市\": \"合肥\", \"类别\": \"断网\", \"优先级\": \"高\"}",
+        "correct": true,
+        "output_tokens": 20
+      }
+    ]
+  }
+}

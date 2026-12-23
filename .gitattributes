@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.tgz binary
+# Preserve the bytes of the original data, including BOMs and CRLF.
+logs/** -text -whitespace
+reports/** -text -whitespace
+fixtures/** -text -whitespace

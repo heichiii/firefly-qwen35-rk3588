@@ -1,0 +1,785 @@
+Tuning: loading model; cache=/home/firefly/.cache/open_rknpu2_lm_infer (existing entries are reused)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1728, cache hit (571.4us)
+Tuning W8: M=1 K=2560 N=64 Ktile=2048, cache hit (60.7us)
+Tuning W8: M=192 K=2560 N=64 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k2560-n64-kt2048.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2048 Nt=32
+autotune: total layout=normal Kt=2048 Nt=32 478.96 us
+autotune: total layout=native Kt=2048 Nt=32 342.74 us
+autotune: total layout=pn8 Kt=2048 Nt=32 264.76 us
+autotune: total layout=pn16 Kt=2048 Nt=32 262.33 us
+autotune: total layout=pc8 Kt=2048 Nt=32 391.84 us
+autotune: total layout=p8 Kt=2048 Nt=32 259.90 us
+autotune: total layout=p16 Kt=2048 Nt=32 258.73 us
+Tuning W8 done: 0.05s, best=258.7us
+Tuning W8: M=1 K=2560 N=64 Ktile=2560, cache hit (40.1us)
+Tuning W8: M=192 K=2560 N=64 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k2560-n64-kt2560.tune
+autotune: fixed npu=0x3 cpu=0xf0/4 anchor Kt=2560 Nt=32
+autotune: total layout=normal Kt=2560 Nt=32 441.53 us
+autotune: total layout=native Kt=2560 Nt=32 296.36 us
+autotune: total layout=pn16 Kt=2560 Nt=32 265.54 us
+autotune: total layout=pc8 Kt=2560 Nt=32 391.45 us
+autotune: total layout=p16 Kt=2560 Nt=32 263.11 us
+Tuning W8 done: 0.03s, best=263.1us
+Tuning W4: M=1 K=4096 N=2560 Ktile=1824, cache hit (206.5us)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1792, cache hit (835.6us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1856, cache hit (443.6us)
+loaded Qwen3.5 layer 1/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1792, cache hit (555.8us)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1792, cache hit (214.4us)
+Tuning W8: M=1 K=9216 N=2560 Ktile=2048, cache hit (910.4us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k9216-n2560-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=864
+autotune: total layout=normal Kt=2048 Nt=448 6071.89 us
+autotune: total layout=normal Kt=2048 Nt=864 5092.96 us
+autotune: total layout=native Kt=2048 Nt=448 5453.69 us
+autotune: total layout=native Kt=2048 Nt=864 5263.21 us
+autotune: total layout=pn8 Kt=2048 Nt=448 4724.85 us
+autotune: total layout=pn8 Kt=2048 Nt=864 4493.05 us
+autotune: total layout=pn16 Kt=2048 Nt=448 4705.30 us
+autotune: total layout=pn16 Kt=2048 Nt=864 4470.30 us
+autotune: total layout=pc8 Kt=2048 Nt=448 6071.40 us
+autotune: total layout=pc8 Kt=2048 Nt=864 5061.85 us
+autotune: total layout=p8 Kt=2048 Nt=448 4922.91 us
+autotune: total layout=p8 Kt=2048 Nt=864 4509.87 us
+Tuning W8 done: 1.23s, best=4470.3us
+Tuning W8: M=1 K=9216 N=2560 Ktile=3072, cache hit (839.5us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=3072, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k9216-n2560-kt3072.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=3072 Nt=864
+autotune: total layout=normal Kt=3072 Nt=448 6779.24 us
+autotune: total layout=normal Kt=3072 Nt=864 5936.64 us
+autotune: total layout=native Kt=3072 Nt=448 6780.60 us
+autotune: total layout=native Kt=3072 Nt=864 6353.37 us
+autotune: total layout=pn16 Kt=3072 Nt=448 5350.92 us
+autotune: total layout=pn16 Kt=3072 Nt=864 5043.57 us
+autotune: total layout=pc8 Kt=3072 Nt=448 6538.98 us
+autotune: total layout=pc8 Kt=3072 Nt=864 5637.65 us
+Tuning W8 done: 0.94s, best=5043.6us
+Tuning W8: M=1 K=9216 N=2560 Ktile=4096, cache hit (855.8us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=4096, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k9216-n2560-kt4096.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=4096 Nt=864
+autotune: total layout=normal Kt=4096 Nt=448 7077.35 us
+autotune: total layout=normal Kt=4096 Nt=864 6245.44 us
+autotune: total layout=native Kt=4096 Nt=448 7371.38 us
+autotune: total layout=native Kt=4096 Nt=864 6909.43 us
+autotune: total layout=pn16 Kt=4096 Nt=448 5933.62 us
+autotune: total layout=pn16 Kt=4096 Nt=864 5620.05 us
+autotune: total layout=pc8 Kt=4096 Nt=448 7195.97 us
+autotune: total layout=pc8 Kt=4096 Nt=864 6216.47 us
+Tuning W8 done: 0.99s, best=5620.1us
+loaded Qwen3.5 layer 2/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1760, cache hit (834.4us)
+loaded Qwen3.5 layer 3/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1824, cache hit (467.7us)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1888, cache hit (215.3us)
+loaded Qwen3.5 layer 4/32 (FullAttention)
+loaded Qwen3.5 layer 5/32 (LinearAttention)
+loaded Qwen3.5 layer 6/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1856, cache hit (206.1us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1888, cache hit (444.2us)
+loaded Qwen3.5 layer 7/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1760, cache hit (459.3us)
+loaded Qwen3.5 layer 8/32 (FullAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1760, cache hit (575.2us)
+loaded Qwen3.5 layer 9/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1696, cache hit (578.1us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1792, cache hit (459.1us)
+loaded Qwen3.5 layer 10/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1696, cache hit (805.7us)
+loaded Qwen3.5 layer 11/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1792, cache hit (458.1us)
+loaded Qwen3.5 layer 12/32 (FullAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1568, cache hit (582.2us)
+loaded Qwen3.5 layer 13/32 (LinearAttention)
+loaded Qwen3.5 layer 14/32 (LinearAttention)
+loaded Qwen3.5 layer 15/32 (LinearAttention)
+loaded Qwen3.5 layer 16/32 (FullAttention)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1920, cache hit (434.2us)
+loaded Qwen3.5 layer 17/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1792, cache hit (548.2us)
+Tuning W8: M=1 K=2560 N=64 Ktile=2048, cache hit (60.7us)
+Tuning W8: M=192 K=2560 N=64 Ktile=2048, cache hit (258.7us)
+Tuning W8: M=1 K=2560 N=64 Ktile=2560, cache hit (40.1us)
+Tuning W8: M=192 K=2560 N=64 Ktile=2560, cache hit (263.1us)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1824, cache hit (201.8us)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1760, cache hit (821.6us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1888, cache hit (460.0us)
+loaded Qwen3.5 layer 18/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1856, cache hit (205.4us)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1792, cache hit (831.7us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1920, cache hit (454.4us)
+loaded Qwen3.5 layer 19/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1728, cache hit (493.8us)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1920, cache hit (204.9us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1856, cache hit (453.3us)
+loaded Qwen3.5 layer 20/32 (FullAttention)
+loaded Qwen3.5 layer 21/32 (LinearAttention)
+loaded Qwen3.5 layer 22/32 (LinearAttention)
+loaded Qwen3.5 layer 23/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1792, cache hit (457.7us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1824, cache hit (432.6us)
+loaded Qwen3.5 layer 24/32 (FullAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1888, cache hit (208.0us)
+Tuning W4: M=1 K=2560 N=18432 Ktile=1728, cache hit (812.7us)
+loaded Qwen3.5 layer 25/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=1952, cache hit (207.3us)
+loaded Qwen3.5 layer 26/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=12288 Ktile=1760, cache hit (546.8us)
+loaded Qwen3.5 layer 27/32 (LinearAttention)
+Tuning W4: M=1 K=2560 N=10240 Ktile=1760, cache hit (470.2us)
+Tuning W4: M=1 K=9216 N=2560 Ktile=1792, cache hit (462.2us)
+loaded Qwen3.5 layer 28/32 (FullAttention)
+Tuning W8: M=1 K=9216 N=2560 Ktile=2048, cache hit (910.4us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=2048, cache hit (4470.3us)
+Tuning W8: M=1 K=9216 N=2560 Ktile=3072, cache hit (839.5us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=3072, cache hit (5043.6us)
+Tuning W8: M=1 K=9216 N=2560 Ktile=4096, cache hit (855.8us)
+Tuning W8: M=192 K=9216 N=2560 Ktile=4096, cache hit (5620.1us)
+loaded Qwen3.5 layer 29/32 (LinearAttention)
+loaded Qwen3.5 layer 30/32 (LinearAttention)
+loaded Qwen3.5 layer 31/32 (LinearAttention)
+Tuning W4: M=1 K=4096 N=2560 Ktile=2048, cache hit (200.7us)
+loaded Qwen3.5 layer 32/32 (FullAttention)
+Tuning W8: M=1 K=2560 N=248320 Ktile=2048, cache hit (20426.0us)
+Tuning W8: M=192 K=2560 N=248320 Ktile=2048, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k2560-n248320-kt2048.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2048 Nt=3072
+autotune: total layout=normal Kt=2048 Nt=1536 146698.25 us
+autotune: total layout=normal Kt=2048 Nt=3072 139396.59 us
+autotune: total layout=native Kt=2048 Nt=1536 150966.60 us
+autotune: total layout=native Kt=2048 Nt=3072 146990.14 us
+autotune: total layout=pn8 Kt=2048 Nt=1536 136944.52 us
+autotune: total layout=pn8 Kt=2048 Nt=3072 134705.96 us
+autotune: total layout=pn16 Kt=2048 Nt=1536 136466.62 us
+autotune: total layout=pn16 Kt=2048 Nt=3072 133159.31 us
+Tuning W8 done: 36.84s, best=133159.3us
+Tuning W8: M=1 K=2560 N=248320 Ktile=2560, cache hit (20193.5us)
+Tuning W8: M=192 K=2560 N=248320 Ktile=2560, cache miss
+autotune cache: miss /home/firefly/.cache/open_rknpu2_lm_infer/w8-m192-k2560-n248320-kt2560.tune
+autotune: fixed npu=0x7 cpu=0xf0/4 anchor Kt=2560 Nt=3072
+autotune: total layout=normal Kt=2560 Nt=1536 135755.28 us
+autotune: total layout=normal Kt=2560 Nt=3072 130899.56 us
+autotune: total layout=native Kt=2560 Nt=1536 147191.31 us
+autotune: total layout=native Kt=2560 Nt=3072 143512.67 us
+autotune: total layout=pn16 Kt=2560 Nt=1536 123180.78 us
+autotune: total layout=pn16 Kt=2560 Nt=3072 123599.75 us
+Tuning W8 done: 25.84s, best=123180.8us
+Tuning batch 1/1: M=192
+Tuning shapes 1/21: domain=15 W4 M=192 K=2560 N=10240 Ktile=1760
+Tuning W4: M=192 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.9s best=6112.7us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.4s best=4920.8us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.0s best=4632.5us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.6s best=4632.5us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.0s best=4632.5us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.3s best=4520.3us
+Tuning W4 done: 3.82s, best=4520.3us
+Tuning shapes 2/21: domain=15 W4 M=192 K=2560 N=10240 Ktile=1792
+Tuning W4: M=192 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.9s best=6125.7us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.4s best=4907.7us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.0s best=4675.3us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.5s best=4675.3us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.0s best=4675.3us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.3s best=4509.2us
+Tuning W4 done: 3.76s, best=4509.2us
+Tuning shapes 3/21: domain=15 W4 M=192 K=2560 N=10240 Ktile=1824
+Tuning W4: M=192 K=2560 N=10240 Ktile=1824, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.9s best=6147.1us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.4s best=4926.2us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.0s best=4691.9us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.6s best=4691.9us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.0s best=4691.7us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.3s best=4638.6us
+Tuning W4 done: 3.82s, best=4638.6us
+Tuning shapes 4/21: domain=15 W4 M=192 K=2560 N=12288 Ktile=1568
+Tuning W4: M=192 K=2560 N=12288 Ktile=1568, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1568 limit=1568 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8219.5us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.8s best=7044.5us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6663.1us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6663.1us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=3.9s best=6654.1us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6654.1us
+Tuning W4 done: 4.95s, best=6654.1us
+Tuning shapes 5/21: domain=15 W4 M=192 K=2560 N=12288 Ktile=1696
+Tuning W4: M=192 K=2560 N=12288 Ktile=1696, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8365.7us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.9s best=6981.1us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6713.0us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6713.0us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=4.0s best=6713.0us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6713.0us
+Tuning W4 done: 4.97s, best=6713.0us
+Tuning shapes 6/21: domain=15 W4 M=192 K=2560 N=12288 Ktile=1728
+Tuning W4: M=192 K=2560 N=12288 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8255.8us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.8s best=7005.1us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6649.6us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6649.6us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=3.9s best=6649.6us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6647.3us
+Tuning W4 done: 4.94s, best=6647.3us
+Tuning shapes 7/21: domain=15 W4 M=192 K=2560 N=12288 Ktile=1760
+Tuning W4: M=192 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8262.1us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.8s best=6988.0us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6761.4us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6761.4us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=3.9s best=6613.5us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6455.1us
+Tuning W4 done: 4.95s, best=6455.1us
+Tuning shapes 8/21: domain=15 W4 M=192 K=2560 N=12288 Ktile=1792
+Tuning W4: M=192 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8279.9us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.9s best=7011.0us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6695.2us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6695.2us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=4.0s best=6695.2us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6519.1us
+Tuning W4 done: 4.98s, best=6519.1us
+Tuning shapes 9/21: domain=15 W4 M=192 K=2560 N=18432 Ktile=1696
+Tuning W4: M=192 K=2560 N=18432 Ktile=1696, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1696 limit=1696 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=12063.2us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=9963.2us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.8s best=9606.8us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9606.8us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.8s best=9606.8us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.3s best=9431.1us
+Tuning W4 done: 7.15s, best=9431.1us
+Tuning shapes 10/21: domain=15 W4 M=192 K=2560 N=18432 Ktile=1760
+Tuning W4: M=192 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=11903.1us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=9958.9us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.8s best=9617.7us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9617.7us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.8s best=9596.3us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.3s best=9380.4us
+Tuning W4 done: 7.13s, best=9380.4us
+Tuning shapes 11/21: domain=15 W4 M=192 K=2560 N=18432 Ktile=1792
+Tuning W4: M=192 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=11934.9us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=9965.4us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.8s best=9681.6us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9681.6us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.8s best=9579.2us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.3s best=9579.2us
+Tuning W4 done: 7.17s, best=9579.2us
+Tuning shapes 12/21: domain=15 W4 M=192 K=4096 N=2560 Ktile=1792
+Tuning W4: M=192 K=4096 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2411.0us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2260.0us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2212.5us
+Tuning W4 done: 1.00s, best=2212.5us
+Tuning shapes 13/21: domain=15 W4 M=192 K=4096 N=2560 Ktile=1824
+Tuning W4: M=192 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2383.9us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2220.6us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2205.5us
+Tuning W4 done: 0.99s, best=2205.5us
+Tuning shapes 14/21: domain=15 W4 M=192 K=4096 N=2560 Ktile=1856
+Tuning W4: M=192 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2392.8us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2270.7us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2270.7us
+Tuning W4 done: 1.00s, best=2270.7us
+Tuning shapes 15/21: domain=15 W4 M=192 K=4096 N=2560 Ktile=1888
+Tuning W4: M=192 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2396.1us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2278.8us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2256.2us
+Tuning W4 done: 1.00s, best=2256.2us
+Tuning shapes 16/21: domain=15 W4 M=192 K=9216 N=2560 Ktile=1792
+Tuning W4: M=192 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4645.8us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4466.2us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4172.7us
+Tuning W4 done: 2.01s, best=4172.7us
+Tuning shapes 17/21: domain=15 W4 M=192 K=9216 N=2560 Ktile=1856
+Tuning W4: M=192 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4432.8us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4224.2us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4068.2us
+Tuning W4 done: 1.97s, best=4068.2us
+Tuning shapes 18/21: domain=15 W4 M=192 K=9216 N=2560 Ktile=1888
+Tuning W4: M=192 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4424.6us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4247.0us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4063.9us
+Tuning W4 done: 1.97s, best=4063.9us
+Tuning shapes 19/21: domain=15 W4 M=192 K=9216 N=2560 Ktile=1920
+Tuning W4: M=192 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4411.8us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4227.2us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4014.5us
+Tuning W4 done: 1.97s, best=4014.5us
+Tuning shapes 20/21: domain=15 W8 M=192 K=2560 N=64 Ktile=2560
+Tuning shapes 21/21: domain=15 W8 M=192 K=9216 N=2560 Ktile=3072
+Tuning shapes 1/21: domain=14 W4 M=192 K=2560 N=10240 Ktile=1728
+Tuning W4: M=192 K=2560 N=10240 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.9s best=6236.8us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.4s best=4980.5us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.0s best=4711.4us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.6s best=4711.4us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.1s best=4711.4us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.3s best=4535.3us
+Tuning W4 done: 3.84s, best=4535.3us
+Tuning shapes 2/21: domain=14 W4 M=192 K=2560 N=10240 Ktile=1760
+Tuning W4: M=192 K=2560 N=10240 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=0.9s best=6245.9us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.4s best=4987.3us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.0s best=4744.0us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.6s best=4744.0us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.1s best=4744.0us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.3s best=4580.7us
+Tuning W4 done: 3.84s, best=4580.7us
+Tuning shapes 3/21: domain=14 W4 M=192 K=2560 N=10240 Ktile=1792
+Tuning W4: M=192 K=2560 N=10240 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=10240 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=10240 [###.................] 5/28 (17%) elapsed=1.0s best=6805.6us
+W4 M=192 K=2560 N=10240 [#######.............] 10/28 (35%) elapsed=1.5s best=5843.5us
+W4 M=192 K=2560 N=10240 [##########..........] 15/28 (53%) elapsed=2.2s best=5429.1us
+W4 M=192 K=2560 N=10240 [##############......] 20/28 (71%) elapsed=2.8s best=5429.1us
+W4 M=192 K=2560 N=10240 [#################...] 25/28 (89%) elapsed=3.3s best=5402.6us
+W4 M=192 K=2560 N=10240 [####################] 28/28 (100%) elapsed=3.6s best=5402.6us
+Tuning W4 done: 4.09s, best=5402.6us
+Tuning shapes 4/21: domain=14 W4 M=192 K=2560 N=12288 Ktile=1760
+Tuning W4: M=192 K=2560 N=12288 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8130.1us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.8s best=7073.2us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6719.8us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6719.8us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=4.0s best=6719.8us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.3s best=6554.3us
+Tuning W4 done: 4.97s, best=6554.3us
+Tuning shapes 5/21: domain=14 W4 M=192 K=2560 N=12288 Ktile=1792
+Tuning W4: M=192 K=2560 N=12288 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=12288 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=12288 [###.................] 5/28 (17%) elapsed=1.2s best=8249.4us
+W4 M=192 K=2560 N=12288 [#######.............] 10/28 (35%) elapsed=1.9s best=7170.9us
+W4 M=192 K=2560 N=12288 [##########..........] 15/28 (53%) elapsed=2.6s best=6770.9us
+W4 M=192 K=2560 N=12288 [##############......] 20/28 (71%) elapsed=3.3s best=6770.9us
+W4 M=192 K=2560 N=12288 [#################...] 25/28 (89%) elapsed=4.0s best=6770.9us
+W4 M=192 K=2560 N=12288 [####################] 28/28 (100%) elapsed=4.4s best=6770.9us
+Tuning W4 done: 5.01s, best=6770.9us
+Tuning shapes 6/21: domain=14 W4 M=192 K=2560 N=18432 Ktile=1728
+Tuning W4: M=192 K=2560 N=18432 Ktile=1728, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1728 limit=1728 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=12178.5us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=10230.7us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.9s best=9941.8us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9941.8us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.8s best=9703.7us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.4s best=9619.8us
+Tuning W4 done: 7.21s, best=9619.8us
+Tuning shapes 7/21: domain=14 W4 M=192 K=2560 N=18432 Ktile=1760
+Tuning W4: M=192 K=2560 N=18432 Ktile=1760, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1760 limit=1760 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=12235.4us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=10274.5us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.9s best=9768.8us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9768.8us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.8s best=9768.8us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.4s best=9739.3us
+Tuning W4 done: 7.23s, best=9739.3us
+Tuning shapes 8/21: domain=14 W4 M=192 K=2560 N=18432 Ktile=1792
+Tuning W4: M=192 K=2560 N=18432 Ktile=1792, cache miss
+w4 autotune: 28 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=2560 N=18432 [....................] 0/28 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=2560 N=18432 [###.................] 5/28 (17%) elapsed=1.7s best=12435.8us
+W4 M=192 K=2560 N=18432 [#######.............] 10/28 (35%) elapsed=2.7s best=10175.8us
+W4 M=192 K=2560 N=18432 [##########..........] 15/28 (53%) elapsed=3.9s best=9840.6us
+W4 M=192 K=2560 N=18432 [##############......] 20/28 (71%) elapsed=4.9s best=9840.6us
+W4 M=192 K=2560 N=18432 [#################...] 25/28 (89%) elapsed=5.9s best=9840.6us
+W4 M=192 K=2560 N=18432 [####################] 28/28 (100%) elapsed=6.4s best=9617.1us
+Tuning W4 done: 7.23s, best=9617.1us
+Tuning shapes 9/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=1824
+Tuning W4: M=192 K=4096 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2257.2us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2150.0us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2086.7us
+Tuning W4 done: 0.97s, best=2086.7us
+Tuning shapes 10/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=1856
+Tuning W4: M=192 K=4096 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2279.9us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2116.3us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2116.3us
+Tuning W4 done: 0.98s, best=2116.3us
+Tuning shapes 11/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=1888
+Tuning W4: M=192 K=4096 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2289.7us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2141.6us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2116.8us
+Tuning W4 done: 0.98s, best=2116.8us
+Tuning shapes 12/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=1920
+Tuning W4: M=192 K=4096 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2263.6us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2130.9us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2093.9us
+Tuning W4 done: 0.98s, best=2093.9us
+Tuning shapes 13/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=1952
+Tuning W4: M=192 K=4096 N=2560 Ktile=1952, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1952 limit=1952 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=2269.2us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.6s best=2149.7us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=2054.3us
+Tuning W4 done: 0.98s, best=2054.3us
+Tuning shapes 14/21: domain=14 W4 M=192 K=4096 N=2560 Ktile=2048
+Tuning W4: M=192 K=4096 N=2560 Ktile=2048, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=2048 limit=2048 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=4096 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=4096 N=2560 [#######.............] 5/14 (35%) elapsed=0.3s best=1989.3us
+W4 M=192 K=4096 N=2560 [##############......] 10/14 (71%) elapsed=0.5s best=1859.1us
+W4 M=192 K=4096 N=2560 [####################] 14/14 (100%) elapsed=0.7s best=1841.4us
+Tuning W4 done: 0.92s, best=1841.4us
+Tuning shapes 15/21: domain=14 W4 M=192 K=9216 N=2560 Ktile=1792
+Tuning W4: M=192 K=9216 N=2560 Ktile=1792, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1792 limit=1792 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4649.3us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4502.3us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4173.5us
+Tuning W4 done: 2.01s, best=4173.5us
+Tuning shapes 16/21: domain=14 W4 M=192 K=9216 N=2560 Ktile=1824
+Tuning W4: M=192 K=9216 N=2560 Ktile=1824, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1824 limit=1824 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4648.7us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4467.8us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4275.2us
+Tuning W4 done: 2.01s, best=4275.2us
+Tuning shapes 17/21: domain=14 W4 M=192 K=9216 N=2560 Ktile=1856
+Tuning W4: M=192 K=9216 N=2560 Ktile=1856, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1856 limit=1856 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4435.4us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4241.4us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4070.0us
+Tuning W4 done: 1.97s, best=4070.0us
+Tuning shapes 18/21: domain=14 W4 M=192 K=9216 N=2560 Ktile=1888
+Tuning W4: M=192 K=9216 N=2560 Ktile=1888, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1888 limit=1888 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4421.6us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4270.1us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4057.5us
+Tuning W4 done: 1.97s, best=4057.5us
+Tuning shapes 19/21: domain=14 W4 M=192 K=9216 N=2560 Ktile=1920
+Tuning W4: M=192 K=9216 N=2560 Ktile=1920, cache miss
+w4 autotune: 14 candidates, npu=0x7 cpu=0xf0 safe=1920 limit=1920 multiplier=1 policy=fixed team/pipeline=1
+W4 M=192 K=9216 N=2560 [....................] 0/14 (0%) elapsed=0.0s best=0.0us
+W4 M=192 K=9216 N=2560 [#######.............] 5/14 (35%) elapsed=0.7s best=4417.5us
+W4 M=192 K=9216 N=2560 [##############......] 10/14 (71%) elapsed=1.1s best=4221.4us
+W4 M=192 K=9216 N=2560 [####################] 14/14 (100%) elapsed=1.3s best=4026.4us
+Tuning W4 done: 1.97s, best=4026.4us
+Tuning shapes 20/21: domain=14 W8 M=192 K=2560 N=64 Ktile=2560
+Tuning shapes 21/21: domain=14 W8 M=192 K=9216 N=2560 Ktile=3072
+Tuning shapes 1/1: domain=13 W8 M=192 K=2560 N=248320 Ktile=2560
+Tuning complete: 278.9s; cache hits=55, searched=45
+{
+  "mode": "text",
+  "batches": [
+    192
+  ],
+  "stats": {
+    "domains": [
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 66,
+        "loaded_w8": 15,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 978164992,
+        "workspace_payload_bytes": 410624312,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 1326141440,
+          "peak_bytes": 1326141440,
+          "creates": 389,
+          "destroys": 8
+        },
+        "tuning_material_bytes": 837888,
+        "workspace_count": 42,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 3932160,
+        "tune_cache_hits": 24,
+        "tune_cache_misses": 24,
+        "npu_core_mask": 7,
+        "tune_calls": 24,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 19,
+        "weight_profile_creations": 66,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": {
+          "query_heads": 16,
+          "kv_heads": 4,
+          "head_dim": 256,
+          "softmax_scale": 0.0625,
+          "core_mask": 7
+        },
+        "weight_geometries": 21,
+        "iommu_domain_id": 15
+      },
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 59,
+        "loaded_w8": 12,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 852755200,
+        "workspace_payload_bytes": 343483680,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 1175519232,
+          "peak_bytes": 1175519232,
+          "creates": 416,
+          "destroys": 8
+        },
+        "tuning_material_bytes": 672000,
+        "workspace_count": 42,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 3932160,
+        "tune_cache_hits": 29,
+        "tune_cache_misses": 19,
+        "npu_core_mask": 7,
+        "tune_calls": 19,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 19,
+        "weight_profile_creations": 59,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": {
+          "query_heads": 16,
+          "kv_heads": 4,
+          "head_dim": 256,
+          "softmax_scale": 0.0625,
+          "core_mask": 7
+        },
+        "weight_geometries": 21,
+        "iommu_domain_id": 14
+      },
+      {
+        "backend": "open-rknpu2",
+        "loaded_w4": 0,
+        "loaded_w8": 1,
+        "idle_prefill_tf32_workspaces": 0,
+        "idle_prefill_fp16_workspaces": 0,
+        "compress_w8a8": false,
+        "weight_payload_bytes_estimated": false,
+        "weight_payload_bytes": 636692480,
+        "workspace_payload_bytes": 192440892,
+        "linear_padding_bytes": 0,
+        "domain_memory": {
+          "live_bytes": 828153856,
+          "peak_bytes": 828153856,
+          "creates": 9,
+          "destroys": 0
+        },
+        "tuning_material_bytes": 993280,
+        "workspace_count": 2,
+        "swiglu_workspace_count": 0,
+        "attention_cpu_staging_bytes": 0,
+        "tune_cache_hits": 2,
+        "tune_cache_misses": 2,
+        "npu_core_mask": 7,
+        "tune_calls": 2,
+        "strategy_fallbacks": 0,
+        "strategy_fallback_calls": 0,
+        "weight_reload_calls": 0,
+        "weight_profile_creations": 0,
+        "cpu_core_mask": 240,
+        "certified_w4_tiles": true,
+        "attention_geometry": null,
+        "weight_geometries": 1,
+        "iommu_domain_id": 13
+      }
+    ],
+    "compress_w8a8": false,
+    "weight_payload_bytes_estimated": false,
+    "rss_kib": 3730556,
+    "peak_rss_kib": 6399504,
+    "loaded_w4": 125,
+    "loaded_w8": 28,
+    "weight_payload_bytes": 2467612672,
+    "workspace_payload_bytes": 946548884,
+    "tuning_material_bytes": 2503168,
+    "workspace_count": 86,
+    "linear_padding_bytes": 0,
+    "tune_cache_hits": 55,
+    "tune_cache_misses": 45,
+    "tune_calls": 45,
+    "strategy_fallbacks": 0,
+    "strategy_fallback_calls": 0,
+    "weight_reload_calls": 38,
+    "weight_profile_creations": 125,
+    "attention_cpu_staging_bytes": 7864320,
+    "position": 0,
+    "layers": 32,
+    "architecture": "qwen3_5",
+    "routed_experts": null,
+    "experts_per_token": null,
+    "expert_min_weight": 0.0,
+    "expert_pruning_renormalize": false,
+    "expert_storage": null,
+    "prefill_logical_chunk": 192,
+    "expert_cache_policy": null,
+    "expert_paging": null,
+    "expert_layers": [],
+    "model_load_ms": 146562.644252,
+    "decoder_ms": 0.0,
+    "head_ms": 0.0,
+    "gdn_state_bytes": 50331648,
+    "gdn_convolution_bytes": 2359296,
+    "gdn_update_log_bytes": 11059200,
+    "gdn_verification_state_bytes": 0,
+    "cpu_scratch_bytes": 64929792,
+    "attention_cache_payload_bytes": 142606336,
+    "mapped_weight_bytes": 4644825424,
+    "attention_backend": "native-npu-gqa-stable-softmax",
+    "kv_dtype": "float16",
+    "lm_head_weight_bits": 8,
+    "lm_head_backend": "open-rknpu2-w8a8",
+    "multimodal_enabled": true,
+    "vision_loaded": false,
+    "next_rope_position": 0,
+    "vision_encoder_calls": 0,
+    "vision_cache_hits": 0,
+    "vision_dtype": "fp16",
+    "vision_encoder_ms": 0.0,
+    "vision_feature_cache_bytes": 0,
+    "trace_directory": null,
+    "attention_tile": 512,
+    "tuning_enabled": true,
+    "tuning_search_enabled": true,
+    "tune_cache": "/home/firefly/.cache/open_rknpu2_lm_infer",
+    "activation_quantization": "full-K maxabs/127, round-away, clamp[-127,127]",
+    "prefill_workspace_cached_domains": [],
+    "prefill_ubatches": 1,
+    "dual_prefill_groups": 0,
+    "stage_timing_scope": "sum of per-ubatch elapsed stages; concurrent lanes overlap",
+    "prefix_truncate": "resident recurrent checkpoints",
+    "prefix_checkpoint_limit": 32,
+    "checkpoint_min_step": 8192,
+    "prefix_checkpoint_positions": [],
+    "prefix_checkpoint_count": 0,
+    "prefix_checkpoint_bytes": 0,
+    "prefix_checkpoint_saves": 0,
+    "prefix_checkpoint_hits": 0,
+    "prefix_checkpoint_save_ms": 0.0,
+    "mtp_checkpoint_available": true,
+    "speculation_enabled": false,
+    "mtp_draft_tokens": 0,
+    "spec_draft_n_max": 0,
+    "spec_type": "none",
+    "spec_draft_model": null,
+    "dflash": null,
+    "spec_draft_p_min": 0.0,
+    "spec_draft_keep_low_confidence": false,
+    "spec_draft_sampling": "greedy",
+    "spec_draft_confidence_top_k": 10,
+    "mtp_decoder_ms": 0.0,
+    "linear_ms": 0.0,
+    "gdn_ms": 0.0,
+    "attention_ms": 0.0,
+    "cpu_ms": 0.0,
+    "gdn_split_ms": 0.0,
+    "gdn_output_copy_ms": 0.0,
+    "attention_verify_calls": 0,
+    "attention_verify_rows": 0,
+    "gdn_backend": "npu-tf32-prefill/cpu-fp32-decode",
+    "gdn_cpu_max_rows": 12,
+    "gdn_cpu_calls": 0,
+    "gdn_cpu_tokens": 0,
+    "gdn_layer_prepare_ms": 0.0,
+    "gdn_buffers_ms": 0.0,
+    "gdn_gates_ms": 0.0,
+    "gdn_output_norm_ms": 0.0,
+    "gdn_npu_precision": "tf32",
+    "gdn_npu_calls": 0,
+    "gdn_npu_tokens": 0,
+    "gdn_npu_workspace_creations": 1,
+    "gdn_npu_ms": 0.0,
+    "gdn_npu_hardware_ms": 0.0,
+    "gdn_npu_prepare_ms": 0.0,
+    "gdn_npu_coefficients_ms": 0.0,
+    "gdn_npu_solve_ms": 0.0,
+    "gdn_npu_collect_ms": 0.0,
+    "gdn_npu_chunks": [
+      {
+        "rows": 192,
+        "chunk": 64
+      }
+    ],
+    "gdn_npu_workspace_rows": [
+      192
+    ]
+  },
+  "elapsed_seconds": 278.887757378
+}

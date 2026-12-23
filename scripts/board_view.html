@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firefly RK3588 · 推理性能剖析</title>
+<style>
+body{margin:20px auto;padding:0 3%;max-width:1440px;color:#162f48;font:15px/1.55 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{padding:8px 18px;border:1px solid #c7d6e0;background:white;color:inherit;border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:#162f48;color:white}
+#plot{position:relative}img{width:100%;display:block}#cursor{position:absolute;top:20%;bottom:12%;width:1px;background:#193a54;pointer-events:none}
+#point{background:#edf4f9;border-radius:6px;padding:10px 16px;white-space:pre-wrap}
+input{width:100%;accent-color:#008270}table{width:100%;border-collapse:collapse}th,td{white-space:nowrap;padding:6px;text-align:right;border-bottom:1px solid #e1eaf3}td:first-child,th:first-child{text-align:left}tr.active{background:#d9f4e9}p{color:#516880}
+</style>
+<nav><b>RK3588　/　KV Cache 已开启　</b></nav>
+<div id="plot"><img alt="硬件时间序列与推理阶段"><div id="cursor"></div></div>
+<div id="point"></div>
+<input type="range" min="0" value="0" aria-label="采样点">
+<p>在图上移动查看最近的采样点，或用滑块和方向键逐点查看。下表按全程计时，负载、频率和温度为阶段采样均值。小于采样周期的请求间隔已省略。</p>
+<div style="overflow:auto"><table><thead><tr><th>操作</th><th>起点 s</th><th>终点 s</th><th>耗时 s</th><th>采样数</th><th>CPU %</th><th>NPU %</th><th>DDR %</th><th>DDR MHz</th><th>SoC °C</th><th>NPU °C</th></tr></thead><tbody></tbody></table></div>
+<p>RKLLM 取首次非空文本回调，MTP 取请求起点加引擎 TTFT。首字前含请求准备、缓存处理与预填充。CPU 为全板八核总忙碌率，NPU 为三核均值，DDR 负载取自 DMC。各传感器刷新窗口可能比采样周期长。</p>
+<script>
+const profiles=/*DATA*/, labels=/*LABELS*/;
+const $=s=>document.querySelector(s),slider=$('input'),img=$('img');
+let current;
+function select(key){
+  current=profiles[key];
+  for(const btn of document.querySelectorAll("button"))btn.setAttribute("aria-pressed",btn.value===key);
+  img.src="data:image/png;base64,"+current.image;
+  slider.max=current.rows.length-1;
+  $("tbody").replaceChildren();
+  for(const s of current.phases){
+    const tr=$("tbody").insertRow();
+    tr.insertCell().textContent=labels[s.task]+(labels[s.task]===s.phase?"":" · "+s.phase);
+    for(const k of ["start_s","end_s","duration_s","n","cpu","npu","ddr","ddr_mhz","soc","npu_c"])
+      tr.insertCell().textContent=s[k]==null?"—":s[k].toFixed(k==="n"?0:k.endsWith("_s")?3:1);
+    tr.onclick=()=>seek((s.start_s+s.end_s)/2,true);
+  }
+  seek(current.start,true);
+}
+function seek(t,zoom){
+  let i=current.rows.findIndex(r=>r.t>=t);
+  if(i<0)i=current.rows.length-1;
+  if(i>0 && t-current.rows[i-1].t<current.rows[i].t-t)i--;
+  slider.value=i;
+  display(i,zoom);
+}
+function display(i,zoom){
+  const r=current.rows[i],t=r.t;
+  const x=zoom && t>=current.start && t<=current.stop?1010+1140*(t-current.start)/(current.stop-current.start):233+700*t/current.end;
+  $("#cursor").style.left=x/22+"%";
+  const values=(prefix,n)=>Array.from({length:n},(_,j)=>r[prefix+j]??"—").join(" / ");
+  $("#point").textContent=t.toFixed(3)+" s　"+(labels[r.task]||"请求间隔")+" · "+r.phase+
+    "　 CPU "+r.cpu+"%　 NPU "+r.npu.toFixed(1)+"%　 DDR "+r.ddr+"% · "+r.ddr_mhz+" MHz　 SoC "+r.soc.toFixed(1)+" °C　 NPU "+r.npu_c.toFixed(1)+" °C\n"+
+    "CPU 0–7 (%)　"+values("cpu",8)+"　 三簇 MHz　"+values("policy_mhz",3)+"　 NPU 0–2 (%)　"+values("npu",3)+"　 "+r.npu_mhz+" MHz";
+  current.phases.forEach((s,j)=>$("tbody").rows[j].classList.toggle("active",s.start_s<=t && t<s.end_s));
+}
+slider.oninput=()=>display(+slider.value,true);
+img.onpointermove=e=>{
+  const x=e.offsetX*2200/img.clientWidth;
+  if(x>=233&&x<=933)seek((x-233)*current.end/700,false);
+  if(x>=1010&&x<=2150)seek(current.start+(x-1010)*(current.stop-current.start)/1140,true);
+};
+for(const [key,p] of Object.entries(profiles)){
+  const btn=document.createElement("button");btn.textContent=p.title;btn.value=key;btn.onclick=()=>select(key);$("nav").append(btn);
+}
+select("rkllm");
+</script></html>

@@ -1,0 +1,254 @@
+{
+  "long-1796093277-0-m128": [
+    {
+      "pp": 169.7386007770149,
+      "decode": 11.848622293778506,
+      "ttft_s": 22.412515895,
+      "wall_s": 33.13592240899743,
+      "temp_median_C": 69.307,
+      "temp_max_C": 71.153,
+      "mem_min_GiB": 10.602699279785156,
+      "capped_samples": 0,
+      "sample_count": 22,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    },
+    {
+      "pp": 169.31807478713304,
+      "decode": 11.835821129086858,
+      "ttft_s": 22.467976399,
+      "wall_s": 33.202797452002415,
+      "temp_median_C": 73.0,
+      "temp_max_C": 74.846,
+      "mem_min_GiB": 10.599376678466797,
+      "capped_samples": 0,
+      "sample_count": 22,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    },
+    {
+      "pp": 169.20592078778586,
+      "decode": 11.774796290489093,
+      "ttft_s": 22.482513222,
+      "wall_s": 33.27274198300438,
+      "temp_median_C": 74.846,
+      "temp_max_C": 76.692,
+      "mem_min_GiB": 10.597530364990234,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    }
+  ],
+  "long-1796093277-1-m256": [
+    {
+      "pp": 170.74262030754014,
+      "decode": 12.501992889036156,
+      "ttft_s": 22.285179267,
+      "wall_s": 32.4462074050025,
+      "temp_median_C": 73.0,
+      "temp_max_C": 74.846,
+      "mem_min_GiB": 9.519351959228516,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    },
+    {
+      "pp": 170.83937163013064,
+      "decode": 12.466746843666263,
+      "ttft_s": 22.273249891,
+      "wall_s": 32.46305239600042,
+      "temp_median_C": 75.769,
+      "temp_max_C": 77.615,
+      "mem_min_GiB": 9.517608642578125,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    },
+    {
+      "pp": 170.2214950148323,
+      "decode": 12.459675399843842,
+      "ttft_s": 22.353719296,
+      "wall_s": 32.54945892399701,
+      "temp_median_C": 77.615,
+      "temp_max_C": 79.461,
+      "mem_min_GiB": 9.515953063964844,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    }
+  ],
+  "long-1796093277-2-m256": [
+    {
+      "pp": 170.60602079827478,
+      "decode": 12.460430289646109,
+      "ttft_s": 22.322427906,
+      "wall_s": 32.51940606500284,
+      "temp_median_C": 74.846,
+      "temp_max_C": 77.615,
+      "mem_min_GiB": 9.52783203125,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    },
+    {
+      "pp": 170.02688110896,
+      "decode": 12.418446357677336,
+      "ttft_s": 22.379226407,
+      "wall_s": 32.610496020002756,
+      "temp_median_C": 77.615,
+      "temp_max_C": 79.461,
+      "mem_min_GiB": 9.523662567138672,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    },
+    {
+      "pp": 170.12247840330326,
+      "decode": 12.379549837370218,
+      "ttft_s": 22.366751273,
+      "wall_s": 32.63012113900186,
+      "temp_median_C": 79.461,
+      "temp_max_C": 81.307,
+      "mem_min_GiB": 9.524463653564453,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": false,
+      "accepted": 78,
+      "proposed": 97
+    }
+  ],
+  "long-1796093277-3-m128": [
+    {
+      "pp": 169.54514182128597,
+      "decode": 11.753701112485293,
+      "ttft_s": 22.439826838,
+      "wall_s": 33.24690846600424,
+      "temp_median_C": 76.692,
+      "temp_max_C": 78.538,
+      "mem_min_GiB": 10.607429504394531,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    },
+    {
+      "pp": 169.40959390414358,
+      "decode": 11.725397618102875,
+      "ttft_s": 22.458219262,
+      "wall_s": 33.29137680399435,
+      "temp_median_C": 79.461,
+      "temp_max_C": 81.307,
+      "mem_min_GiB": 10.603557586669922,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    },
+    {
+      "pp": 169.21099989587228,
+      "decode": 11.598171743950564,
+      "ttft_s": 22.484442481,
+      "wall_s": 33.43693375499424,
+      "temp_median_C": 80.384,
+      "temp_max_C": 83.153,
+      "mem_min_GiB": 10.60513687133789,
+      "capped_samples": 0,
+      "sample_count": 21,
+      "text_matches_ref": true,
+      "accepted": 75,
+      "proposed": 102
+    }
+  ],
+  "128": {
+    "pp": {
+      "median": 169.3638343456383,
+      "range": [
+        169.20592078778586,
+        169.7386007770149
+      ]
+    },
+    "decode": {
+      "median": 11.764248701487194,
+      "range": [
+        11.598171743950564,
+        11.848622293778506
+      ]
+    },
+    "ttft_s": {
+      "median": 22.4630978305,
+      "range": [
+        22.412515895,
+        22.484442481
+      ]
+    },
+    "wall_s": {
+      "median": 33.25982522450431,
+      "range": [
+        33.13592240899743,
+        33.43693375499424
+      ]
+    },
+    "temp_median_C": {
+      "median": 75.769,
+      "range": [
+        69.307,
+        80.384
+      ]
+    },
+    "identical_text": 6
+  },
+  "256": {
+    "pp": {
+      "median": 170.41375790655354,
+      "range": [
+        170.02688110896,
+        170.83937163013064
+      ]
+    },
+    "decode": {
+      "median": 12.460052844744975,
+      "range": [
+        12.379549837370218,
+        12.501992889036156
+      ]
+    },
+    "ttft_s": {
+      "median": 22.338073601,
+      "range": [
+        22.273249891,
+        22.379226407
+      ]
+    },
+    "wall_s": {
+      "median": 32.534432494499924,
+      "range": [
+        32.4462074050025,
+        32.63012113900186
+      ]
+    },
+    "temp_median_C": {
+      "median": 76.69200000000001,
+      "range": [
+        73.0,
+        79.461
+      ]
+    },
+    "identical_text": 0
+  }
+}

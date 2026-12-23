@@ -1,0 +1,201 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /home/firefly/models/qwen3.5-4b_w8a8_rk3588.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 16384, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Using mrope
+init_ms=4750.04
+
+row 0 0 512 9018.592 127 23997.326 9020.282 24004.724 33025.103 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 1 0 512 10271.173 127 24088.822 10272.896 24096.337 34369.307 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 2 0 512 11345.252 127 24065.830 11346.491 24073.715 35420.285 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 3 0 512 11794.404 127 24090.371 11796.169 24097.866 35894.112 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 4 0 512 12068.685 127 24096.844 12070.412 24104.366 36174.856 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 5 0 512 12406.276 127 24102.977 12408.009 24110.523 36518.606 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 6 0 512 12487.302 127 24114.602 12489.031 24122.182 36611.290 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 7 0 512 12468.197 127 24093.006 12469.934 24100.434 36570.440 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 8 0 512 12501.483 127 24125.895 12503.226 24133.361 36636.666 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 9 0 512 12859.808 127 24102.912 12861.556 24110.438 36972.071 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 10 0 512 12650.083 127 24318.787 12651.806 24326.539 36978.417 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 11 0 512 10238.500 127 24322.773 10239.416 24331.229 34570.720 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 12 0 512 10012.160 127 24305.885 10013.069 24314.376 34327.515 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 13 0 512 9869.675 127 24320.580 9871.410 24328.378 34199.861 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 14 0 512 11593.823 127 24076.787 11595.548 24084.303 35679.929 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 15 0 512 12482.756 127 24093.117 12483.652 24101.468 36585.191 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 16 0 512 12550.627 127 24140.088 12552.370 24147.641 36700.083 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 17 0 512 12839.605 127 24144.805 12841.348 24152.268 36993.697 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 18 0 512 12907.338 127 24093.496 12908.450 24101.642 37010.170 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 19 0 512 12835.261 127 24138.324 12836.994 24145.972 36983.055 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 20 0 512 12806.902 127 24134.238 12808.654 24141.818 36950.550 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 21 0 512 12850.597 127 24144.420 12852.322 24152.010 37004.409 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 22 0 512 12864.870 127 24158.354 12866.607 24165.957 37032.642 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 23 0 512 12992.162 127 24139.818 12993.897 24147.374 37141.339 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 24 0 512 12818.500 127 24116.371 12820.244 24123.881 36944.204 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 25 0 512 12865.621 127 24164.455 12867.381 24172.048 37039.503 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 26 0 512 13072.343 127 24139.436 13074.077 24146.967 37221.121 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 27 0 512 12931.143 127 24167.225 12932.873 24174.805 37107.755 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 28 0 512 12916.234 127 24157.316 12917.965 24164.935 37082.978 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 29 0 512 13027.509 127 24165.986 13029.240 24173.598 37202.916 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 30 0 512 12923.464 127 24178.385 12925.212 24185.882 37111.172 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 31 0 512 13048.932 127 24165.176 13050.663 24172.732 37223.473 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 32 0 512 12805.073 127 24098.887 12806.807 24106.418 36913.304 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 33 0 512 12913.510 127 24125.852 12915.244 24133.465 37048.787 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 34 0 512 12618.254 127 24223.398 12619.997 24230.978 36851.054 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 35 0 512 13192.156 127 24113.346 13193.918 24120.900 37314.890 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 36 0 512 13155.486 127 24273.168 13157.245 24280.857 37438.179 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 37 0 512 13155.122 127 24176.203 13156.865 24183.684 37340.628 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 38 0 512 13269.163 127 24159.383 13270.907 24166.924 37437.901 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 39 0 512 12826.967 127 24225.613 12828.736 24233.249 37062.063 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 40 0 512 12797.404 127 24235.748 12799.164 24243.439 37042.680 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 41 0 512 13249.660 127 24230.400 13251.383 24238.015 37489.471 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 42 0 512 12955.140 127 24281.916 12956.864 24289.629 37246.570 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 43 0 512 13147.397 127 24300.613 13149.133 24308.261 37457.473 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 44 0 512 13213.781 127 24244.727 13215.512 24252.457 37468.048 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 45 0 512 13165.410 127 24290.865 13167.150 24298.527 37465.747 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 46 0 512 13128.969 127 24313.500 13130.713 24321.309 37452.113 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 47 0 512 13196.753 127 24226.150 13198.493 24233.790 37432.358 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 48 0 512 13275.587 127 24207.299 13276.487 24215.797 37492.363 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 49 0 512 13176.227 127 24262.539 13177.966 24270.312 37448.356 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 50 0 512 12941.086 127 24329.654 12942.834 24337.321 37280.221 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 51 0 512 13122.237 127 24294.303 13123.979 24302.069 37426.125 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 52 0 512 13214.928 127 24291.818 13216.689 24299.394 37516.160 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 53 0 512 13219.432 127 24290.287 13221.181 24297.939 37519.197 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 54 0 512 13256.807 127 24244.199 13258.543 24251.885 37510.505 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 55 0 512 13214.322 127 24259.941 13216.059 24267.676 37483.812 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 56 0 512 13034.443 127 24195.047 13036.182 24202.655 37238.914 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 57 0 512 13168.814 127 24305.387 13170.543 24313.161 37483.781 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 58 0 512 13223.300 127 24342.584 13225.071 24350.355 37575.502 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 59 0 512 13181.934 127 24305.092 13183.672 24312.877 37496.627 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 60 0 512 13195.525 127 24296.211 13197.255 24304.047 37501.371 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 61 0 512 13255.986 127 24293.457 13257.719 24301.120 37558.913 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 62 0 512 13167.984 127 24305.908 13169.731 24313.602 37483.410 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 63 0 512 13289.169 127 24354.010 13290.900 24361.942 37652.921 128 4870.95
+W rkllm: KV cache reuse failed: require full prefix match and cache_tokens < input_tokens. got cache=639(matched=512) input=512. Cache cleared.
+
+row 64 0 512 13297.209 127 24267.158 13298.951 24274.789 37573.812 128 4870.95
